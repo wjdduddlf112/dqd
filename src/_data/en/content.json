@@ -1,0 +1,219 @@
+{
+  "lang": "en",
+  "localeLabel": "EN",
+  "otherLocaleLabel": "KR",
+  "prefix": "/en",
+  "homePath": "/en/",
+  "meta": {
+    "home": {
+      "title": "VAN Conference 2026 | Official VAN Conferences and Forums",
+      "description": "VAN plans and hosts conferences and forums that connect experts, institutions, companies, and new generations across technology, industry, policy, politics, and society."
+    },
+    "conference": {
+      "title": "VAN Conference 2026 | The Arena of Innovation",
+      "description": "Official information for VAN Conference 2026, held on September 12, 2026 at Snowflake Square Hall, Sookmyung Women's University."
+    },
+    "about": {
+      "title": "ABOUT VAN | VAN",
+      "description": "VAN is a planning and cooperation platform connecting people, institutions, and companies through conferences and forums."
+    },
+    "application": {
+      "title": "APPLICATION | VAN",
+      "description": "Apply for VAN Conference 2026 as an individual, group, or VAN recruiting candidate."
+    },
+    "partners": {
+      "title": "PARTNERS | VAN",
+      "description": "Explore VAN's network of sponsors, partners, supporting organizations, and media partners."
+    },
+    "archive": {
+      "title": "ARCHIVE | VAN",
+      "description": "Read records from VAN conferences, forums, news, insights, and media publications."
+    },
+    "contact": {
+      "title": "CONTACT | VAN",
+      "description": "Contact VAN for conference cooperation, sponsorship, invitations, partnerships, media, and general inquiries."
+    },
+    "privacy": {
+      "title": "PRIVACY | VAN",
+      "description": "Privacy notice for the official VAN website, including collected items, purpose, and retention period."
+    },
+    "notFound": {
+      "title": "404 | VAN",
+      "description": "The requested page could not be found."
+    }
+  },
+  "nav": [
+    { "label": "CONFERENCE", "href": "/en/conference/2026/" },
+    { "label": "ABOUT", "href": "/en/about/" },
+    { "label": "APPLICATION", "href": "/en/application/" },
+    { "label": "PARTNERS", "href": "/en/partners/" },
+    { "label": "ARCHIVE", "href": "/en/archive/" },
+    { "label": "CONTACT", "href": "/en/contact/" }
+  ],
+  "footer": {
+    "tagline": "Connecting the next generation of questions and action through conferences and forums.",
+    "copyright": "© 2026 VAN. All rights reserved."
+  },
+  "labels": {
+    "explore": "EXPLORE CONFERENCE",
+    "apply": "APPLY NOW",
+    "viewConference": "View Conference",
+    "viewArchive": "View Archive",
+    "workWithVan": "Work with VAN",
+    "contactUs": "Contact Us",
+    "readMore": "Read More",
+    "backArchive": "Back to Archive",
+    "related": "More from the Archive",
+    "all": "ALL",
+    "privacy": "Privacy Policy"
+  },
+  "conference": {
+    "eyebrow": "VAN CONFERENCE 2026",
+    "title": "Questioning Innovation in an Era of Upheaval",
+    "subtitle": "THE ARENA OF INNOVATION",
+    "date": "2026.09.12 SAT",
+    "venue": "Snowflake Square Hall, Sookmyung Women's University",
+    "summary": "VAN Conference 2026 asks what innovation means when technology, industry, policy, politics, and society are changing at once.",
+    "overview": [
+      { "label": "Date", "value": "2026.09.12 SAT" },
+      { "label": "Venue", "value": "Snowflake Square Hall, Sookmyung Women's University" },
+      { "label": "Format", "value": "Keynote · Panel · Networking" },
+      { "label": "Audience", "value": "Experts, companies, institutions, and new generations" }
+    ],
+    "theme": [
+      "Structural changes created by technology across industry and public agendas",
+      "How policy, politics, and social discourse meet new execution models",
+      "Conditions that help new generations turn questions into cooperation"
+    ],
+    "program": [
+      { "time": "10:00", "track": "Opening", "title": "Opening Address", "description": "Introducing the central question and flow of VAN Conference 2026." },
+      { "time": "10:30", "track": "Keynote", "title": "Innovation in an Era of Upheaval", "description": "Redefining innovation across technology, industry, and policy change." },
+      { "time": "13:00", "track": "Panel", "title": "THE ARENA OF INNOVATION", "description": "A public discussion where perspectives from different fields meet." },
+      { "time": "15:30", "track": "Forum", "title": "Next Generation Roundtable", "description": "A focused session connecting new generations with institutions and companies." },
+      { "time": "17:00", "track": "Networking", "title": "VAN Partnership Reception", "description": "Networking for sponsorship, co-hosting, invitations, and media cooperation." }
+    ],
+    "speakers": [
+      { "name": "Doyoon Kim", "organization": "VAN Invited Speaker", "position": "Technology Strategy Lead" },
+      { "name": "Jiwon Lee", "organization": "Public Innovation Lab", "position": "Policy Researcher" },
+      { "name": "Seojun Park", "organization": "Future Industry Forum", "position": "Managing Partner" },
+      { "name": "Harin Jung", "organization": "Next Society Institute", "position": "Director" }
+    ],
+    "guests": [
+      { "name": "VVIP GUEST", "organization": "Partner Institution", "position": "Representative" },
+      { "name": "SPECIAL GUEST", "organization": "Corporate Partner", "position": "Executive" },
+      { "name": "INVITED GUEST", "organization": "Media Partner", "position": "Editor" }
+    ],
+    "alumni": [
+      { "name": "ALUMNI NAME", "organization": "Previous VAN Forum", "position": "Speaker Alumni" },
+      { "name": "ALUMNI NAME", "organization": "VAN Network", "position": "Program Contributor" },
+      { "name": "ALUMNI NAME", "organization": "Partner Community", "position": "Advisor" }
+    ],
+    "venueDetail": "Snowflake Square Hall at Sookmyung Women's University provides strong accessibility and a stable conference environment in central Seoul.",
+    "sponsors": [
+      { "name": "Sponsor Alpha", "tier": "Lead Sponsor" },
+      { "name": "Sponsor Beta", "tier": "Official Sponsor" },
+      { "name": "Sponsor Gamma", "tier": "Innovation Sponsor" }
+    ],
+    "partners": [
+      { "name": "Partner One", "tier": "Program Partner" },
+      { "name": "Partner Two", "tier": "Community Partner" },
+      { "name": "Partner Three", "tier": "Forum Partner" }
+    ],
+    "supporting": [
+      { "name": "Supporting Org A", "tier": "Supporting Organization" },
+      { "name": "Supporting Org B", "tier": "Supporting Organization" }
+    ],
+    "media": [
+      { "name": "Media Partner A", "tier": "Media Partner" },
+      { "name": "Media Partner B", "tier": "Media Partner" }
+    ]
+  },
+  "home": {
+    "aboutPreview": "VAN plans and hosts conferences and forums that connect people and institutions across technology, industry, policy, politics, and society.",
+    "previous": [
+      { "title": "Future Policy Forum", "year": "2026", "type": "FORUM" },
+      { "title": "Innovation Brief Session", "year": "2026", "type": "INSIGHTS" },
+      { "title": "VAN Network Roundtable", "year": "2025", "type": "FORUM" }
+    ],
+    "join": "Receive updates on VAN's next conferences, forums, and partnership opportunities."
+  },
+  "about": {
+    "intro": "VAN is an independent planning and cooperation platform connecting experts, companies, institutions, organizations, and new generations through conferences and forums.",
+    "sections": [
+      { "title": "Who We Are", "body": "VAN identifies necessary questions in moments of change and designs public settings where people and organizations can work through them together." },
+      { "title": "What We Do", "body": "We plan conferences, forums, roundtables, and editorial content that create points of contact between industry, policy, technology, and society." },
+      { "title": "Our Network", "body": "VAN's network includes experts, companies, institutions, media, and communities, expanding through co-hosting, sponsorship, invitations, and advisory cooperation." },
+      { "title": "Our Activities", "body": "Our activities include official conferences, field-specific forums, cooperation programs, and archive publications." }
+    ],
+    "team": [
+      { "name": "NAME", "position": "Founder / Director" },
+      { "name": "NAME", "position": "Conference Lead" },
+      { "name": "NAME", "position": "Partnership Lead" },
+      { "name": "NAME", "position": "Program Manager" }
+    ]
+  },
+  "application": {
+    "intro": "Choose an application type to open the form. This version includes validation and a mock success state, with backend integration isolated in one script.",
+    "types": [
+      { "id": "individual", "title": "Individual Application", "label": "Individual attendee", "description": "Apply to attend VAN Conference 2026 as an individual." },
+      { "id": "group", "title": "Group Application", "label": "Group attendee", "description": "Request participation or seat allocation for a company, institution, or organization." },
+      { "id": "recruiting", "title": "VAN Recruiting", "label": "Join VAN", "description": "Apply to join VAN's event planning, content, or partnership operations." }
+    ],
+    "form": {
+      "title": "Application Form",
+      "submit": "Submit Application",
+      "success": "Your application has been received. The VAN team will review it and follow up.",
+      "agreement": "I agree to the collection and use of personal information"
+    }
+  },
+  "partnersPage": {
+    "intro": "VAN expands its cooperation network through co-hosted conferences, co-hosted forums, sponsorship, event participation requests, invitations, institutional partnerships, and media inquiries.",
+    "categories": [
+      { "title": "Sponsors", "items": ["Sponsor Alpha", "Sponsor Beta", "Sponsor Gamma", "Sponsor Delta"] },
+      { "title": "Partners", "items": ["Partner One", "Partner Two", "Partner Three", "Partner Four"] },
+      { "title": "Supporting Organizations", "items": ["Supporting Org A", "Supporting Org B", "Supporting Org C"] },
+      { "title": "Media Partners", "items": ["Media Partner A", "Media Partner B", "Media Partner C"] }
+    ]
+  },
+  "archive": {
+    "intro": "VAN Archive is an editorial publication space collecting records, insights, and media notes from VAN conferences and forums.",
+    "filters": ["ALL", "CONFERENCE", "FORUM", "NEWS", "INSIGHTS", "MEDIA"]
+  },
+  "contact": {
+    "intro": "When to contact VAN: reach out when you want to co-plan a conference or forum, discuss sponsorship, invite VAN or related speakers, build a partnership, or make a media inquiry.",
+    "types": [
+      "Conference / Forum",
+      "Sponsorship",
+      "Invitation",
+      "Partnership",
+      "Media",
+      "General"
+    ],
+    "form": {
+      "title": "Contact Form",
+      "submit": "Submit Inquiry",
+      "success": "Your inquiry has been received. The VAN team will review it and reply.",
+      "agreement": "I agree to the collection and use of personal information"
+    }
+  },
+  "privacy": {
+    "intro": "VAN collects and uses the minimum personal information necessary to respond to applications and inquiries.",
+    "sections": [
+      { "title": "Collected Items", "body": "Name, email, phone number, organization, application or inquiry details, and other information entered by the user." },
+      { "title": "Purpose of Collection", "body": "Conference application review, group participation and cooperation inquiries, VAN recruiting, and related communication." },
+      { "title": "Retention Period", "body": "Information is deleted without delay after the purpose is fulfilled, unless applicable law requires retention for a defined period." },
+      { "title": "Third-Party Provision", "body": "VAN does not provide personal information to third parties without user consent." },
+      { "title": "Contact", "body": "For privacy inquiries, contact contact@vanconf.com." }
+    ]
+  },
+  "consent": {
+    "message": "This site may collect visit statistics to improve the service.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "body": "The address may have changed or the page is not yet public.",
+    "cta": "Go Home"
+  }
+}

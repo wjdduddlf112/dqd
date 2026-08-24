@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://www.vanconf.com",
+  "defaultLocale": "ko",
+  "locales": ["ko", "en"],
+  "email": "contact@vanconf.com",
+  "social": [
+    { "label": "Instagram", "url": "https://www.instagram.com/vanconf" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/company/vanconf" },
+    { "label": "YouTube", "url": "https://www.youtube.com/@vanconf" }
+  ]
+}

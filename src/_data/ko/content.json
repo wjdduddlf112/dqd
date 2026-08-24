@@ -1,0 +1,219 @@
+{
+  "lang": "ko",
+  "localeLabel": "KR",
+  "otherLocaleLabel": "EN",
+  "prefix": "",
+  "homePath": "/",
+  "meta": {
+    "home": {
+      "title": "VAN Conference 2026 | VAN 공식 컨퍼런스/포럼",
+      "description": "VAN은 기술, 산업, 정책, 정치, 사회 등 다양한 분야의 전문가와 새로운 세대를 연결해 컨퍼런스와 포럼을 기획·개최합니다."
+    },
+    "conference": {
+      "title": "VAN Conference 2026 | 대격변의 시대, 혁신을 묻다",
+      "description": "2026년 9월 12일 숙명여자대학교 눈꽃광장홀에서 열리는 VAN Conference 2026 공식 안내 페이지입니다."
+    },
+    "about": {
+      "title": "ABOUT VAN | VAN",
+      "description": "VAN은 컨퍼런스와 포럼을 통해 다양한 분야의 사람, 기관, 기업을 연결하는 기획·협력 플랫폼입니다."
+    },
+    "application": {
+      "title": "APPLICATION | VAN",
+      "description": "VAN Conference 2026 개인 참가, 단체 참가, VAN 리크루팅 신청을 선택하고 제출할 수 있습니다."
+    },
+    "partners": {
+      "title": "PARTNERS | VAN",
+      "description": "VAN과 함께하는 후원사, 파트너, 협력 기관, 미디어 파트너 네트워크를 소개합니다."
+    },
+    "archive": {
+      "title": "ARCHIVE | VAN",
+      "description": "VAN이 개최한 컨퍼런스, 포럼, 뉴스, 인사이트, 미디어 기록을 모아 소개합니다."
+    },
+    "contact": {
+      "title": "CONTACT | VAN",
+      "description": "컨퍼런스 공동 개최, 후원, 초청, 파트너십, 미디어 문의 등 VAN 공식 문의 페이지입니다."
+    },
+    "privacy": {
+      "title": "PRIVACY | VAN",
+      "description": "VAN 공식 웹사이트의 개인정보 수집·이용 목적, 수집 항목, 보관 기간 안내입니다."
+    },
+    "notFound": {
+      "title": "404 | VAN",
+      "description": "요청하신 페이지를 찾을 수 없습니다."
+    }
+  },
+  "nav": [
+    { "label": "CONFERENCE", "href": "/conference/2026/" },
+    { "label": "ABOUT", "href": "/about/" },
+    { "label": "APPLICATION", "href": "/application/" },
+    { "label": "PARTNERS", "href": "/partners/" },
+    { "label": "ARCHIVE", "href": "/archive/" },
+    { "label": "CONTACT", "href": "/contact/" }
+  ],
+  "footer": {
+    "tagline": "컨퍼런스와 포럼을 통해 다음 세대의 질문과 실행을 연결합니다.",
+    "copyright": "© 2026 VAN. All rights reserved."
+  },
+  "labels": {
+    "explore": "EXPLORE CONFERENCE",
+    "apply": "APPLY NOW",
+    "viewConference": "컨퍼런스 자세히 보기",
+    "viewArchive": "아카이브 보기",
+    "workWithVan": "Work with VAN",
+    "contactUs": "문의하기",
+    "readMore": "자세히 읽기",
+    "backArchive": "아카이브 목록으로 돌아가기",
+    "related": "다른 아카이브 보기",
+    "all": "ALL",
+    "privacy": "개인정보처리방침"
+  },
+  "conference": {
+    "eyebrow": "VAN CONFERENCE 2026",
+    "title": "대격변의 시대, 혁신을 묻다",
+    "subtitle": "THE ARENA OF INNOVATION",
+    "date": "2026.09.12 SAT",
+    "venue": "숙명여자대학교 눈꽃광장홀",
+    "summary": "VAN Conference 2026은 기술, 산업, 정책, 정치, 사회가 동시에 흔들리는 대격변의 시대에 혁신의 의미를 다시 묻는 자리입니다.",
+    "overview": [
+      { "label": "Date", "value": "2026.09.12 SAT" },
+      { "label": "Venue", "value": "숙명여자대학교 눈꽃광장홀" },
+      { "label": "Format", "value": "Keynote · Panel · Networking" },
+      { "label": "Audience", "value": "전문가, 기업, 기관, 새로운 세대" }
+    ],
+    "theme": [
+      "기술 혁신이 산업과 공공 의제에 미치는 구조적 변화",
+      "정책, 정치, 사회 담론이 새로운 실행 모델을 만나는 방식",
+      "다음 세대가 혁신을 질문하고 협력으로 전환하는 조건"
+    ],
+    "program": [
+      { "time": "10:00", "track": "Opening", "title": "Opening Address", "description": "VAN Conference 2026의 문제의식과 전체 흐름을 소개합니다." },
+      { "time": "10:30", "track": "Keynote", "title": "대격변의 시대와 혁신의 조건", "description": "기술과 산업, 정책의 변화 속에서 혁신을 다시 정의합니다." },
+      { "time": "13:00", "track": "Panel", "title": "THE ARENA OF INNOVATION", "description": "서로 다른 분야의 관점이 만나는 공개 토론 세션입니다." },
+      { "time": "15:30", "track": "Forum", "title": "Next Generation Roundtable", "description": "새로운 세대와 기관·기업 담당자가 함께 협력 의제를 다룹니다." },
+      { "time": "17:00", "track": "Networking", "title": "VAN Partnership Reception", "description": "후원, 공동 개최, 초청, 미디어 협력 논의를 위한 네트워킹입니다." }
+    ],
+    "speakers": [
+      { "name": "김도윤", "organization": "VAN Invited Speaker", "position": "Technology Strategy Lead" },
+      { "name": "이지원", "organization": "Public Innovation Lab", "position": "Policy Researcher" },
+      { "name": "박서준", "organization": "Future Industry Forum", "position": "Managing Partner" },
+      { "name": "정하린", "organization": "Next Society Institute", "position": "Director" }
+    ],
+    "guests": [
+      { "name": "VVIP GUEST", "organization": "Partner Institution", "position": "Representative" },
+      { "name": "SPECIAL GUEST", "organization": "Corporate Partner", "position": "Executive" },
+      { "name": "INVITED GUEST", "organization": "Media Partner", "position": "Editor" }
+    ],
+    "alumni": [
+      { "name": "ALUMNI NAME", "organization": "Previous VAN Forum", "position": "Speaker Alumni" },
+      { "name": "ALUMNI NAME", "organization": "VAN Network", "position": "Program Contributor" },
+      { "name": "ALUMNI NAME", "organization": "Partner Community", "position": "Advisor" }
+    ],
+    "venueDetail": "숙명여자대학교 눈꽃광장홀은 서울 도심 접근성과 안정적인 대형 행사 운영 환경을 갖춘 컨퍼런스 venue입니다.",
+    "sponsors": [
+      { "name": "Sponsor Alpha", "tier": "Lead Sponsor" },
+      { "name": "Sponsor Beta", "tier": "Official Sponsor" },
+      { "name": "Sponsor Gamma", "tier": "Innovation Sponsor" }
+    ],
+    "partners": [
+      { "name": "Partner One", "tier": "Program Partner" },
+      { "name": "Partner Two", "tier": "Community Partner" },
+      { "name": "Partner Three", "tier": "Forum Partner" }
+    ],
+    "supporting": [
+      { "name": "Supporting Org A", "tier": "Supporting Organization" },
+      { "name": "Supporting Org B", "tier": "Supporting Organization" }
+    ],
+    "media": [
+      { "name": "Media Partner A", "tier": "Media Partner" },
+      { "name": "Media Partner B", "tier": "Media Partner" }
+    ]
+  },
+  "home": {
+    "aboutPreview": "VAN은 컨퍼런스와 포럼을 기획·개최하며 기술, 산업, 정책, 정치, 사회 등 다양한 분야의 사람과 기관을 연결합니다.",
+    "previous": [
+      { "title": "Future Policy Forum", "year": "2026", "type": "FORUM" },
+      { "title": "Innovation Brief Session", "year": "2026", "type": "INSIGHTS" },
+      { "title": "VAN Network Roundtable", "year": "2025", "type": "FORUM" }
+    ],
+    "join": "VAN의 다음 컨퍼런스, 포럼, 파트너십 소식을 가장 먼저 받아보세요."
+  },
+  "about": {
+    "intro": "VAN은 컨퍼런스와 포럼을 통해 다양한 분야의 전문가, 기업, 기관, 단체, 새로운 세대를 연결하는 독립적인 기획·협력 플랫폼입니다.",
+    "sections": [
+      { "title": "Who We Are", "body": "VAN은 변화의 한복판에서 필요한 질문을 발견하고, 그 질문을 사람과 조직이 함께 다룰 수 있는 공적 장면으로 설계합니다." },
+      { "title": "What We Do", "body": "컨퍼런스, 포럼, 라운드테이블, 미디어 콘텐츠를 기획해 산업과 정책, 기술과 사회가 만나는 접점을 만듭니다." },
+      { "title": "Our Network", "body": "VAN의 네트워크는 전문가, 기업, 기관, 미디어, 커뮤니티를 포함하며, 공동 개최와 후원, 초청, 자문 협력으로 확장됩니다." },
+      { "title": "Our Activities", "body": "주요 활동은 공식 컨퍼런스 개최, 분야별 포럼 운영, 협력 프로그램 설계, 아카이브 발행입니다." }
+    ],
+    "team": [
+      { "name": "NAME", "position": "Founder / Director" },
+      { "name": "NAME", "position": "Conference Lead" },
+      { "name": "NAME", "position": "Partnership Lead" },
+      { "name": "NAME", "position": "Program Manager" }
+    ]
+  },
+  "application": {
+    "intro": "참가 유형을 선택하면 신청 화면이 열립니다. 현재는 제출 성공 상태까지 확인할 수 있는 mock form이며, 실제 backend 연결 위치는 코드에서 분리되어 있습니다.",
+    "types": [
+      { "id": "individual", "title": "Individual Application", "label": "개인 참가 신청", "description": "VAN Conference 2026에 개인 자격으로 참가를 신청합니다." },
+      { "id": "group", "title": "Group Application", "label": "단체 참가 신청", "description": "기업, 기관, 단체 단위의 참가 또는 좌석 배정을 문의합니다." },
+      { "id": "recruiting", "title": "VAN Recruiting", "label": "VAN 리크루팅", "description": "VAN의 행사 기획, 콘텐츠, 파트너십 운영에 함께할 기회를 신청합니다." }
+    ],
+    "form": {
+      "title": "Application Form",
+      "submit": "신청 제출",
+      "success": "신청이 접수되었습니다. VAN 운영팀이 확인 후 연락드릴 예정입니다.",
+      "agreement": "개인정보 수집·이용에 동의합니다"
+    }
+  },
+  "partnersPage": {
+    "intro": "VAN은 공동 컨퍼런스 개최, 공동 포럼 개최, 후원, 행사 참여 요청, 초청, 기관·기업·단체 Partnership, Media Inquiry를 통해 협력 네트워크를 확장합니다.",
+    "categories": [
+      { "title": "Sponsors", "items": ["Sponsor Alpha", "Sponsor Beta", "Sponsor Gamma", "Sponsor Delta"] },
+      { "title": "Partners", "items": ["Partner One", "Partner Two", "Partner Three", "Partner Four"] },
+      { "title": "Supporting Organizations", "items": ["Supporting Org A", "Supporting Org B", "Supporting Org C"] },
+      { "title": "Media Partners", "items": ["Media Partner A", "Media Partner B", "Media Partner C"] }
+    ]
+  },
+  "archive": {
+    "intro": "VAN Archive는 컨퍼런스와 포럼의 기록, 인사이트, 미디어 노트를 editorial publication 형태로 축적하는 공식 아카이브입니다.",
+    "filters": ["ALL", "CONFERENCE", "FORUM", "NEWS", "INSIGHTS", "MEDIA"]
+  },
+  "contact": {
+    "intro": "When to contact VAN: 새로운 컨퍼런스 또는 포럼을 공동으로 기획하고 싶거나, 후원·초청·파트너십·미디어 협력이 필요한 경우 VAN에 문의할 수 있습니다.",
+    "types": [
+      "Conference / Forum",
+      "Sponsorship",
+      "Invitation",
+      "Partnership",
+      "Media",
+      "General"
+    ],
+    "form": {
+      "title": "Contact Form",
+      "submit": "문의 제출",
+      "success": "문의가 접수되었습니다. VAN 운영팀이 내용을 확인한 뒤 회신드리겠습니다.",
+      "agreement": "개인정보 수집·이용에 동의합니다"
+    }
+  },
+  "privacy": {
+    "intro": "VAN은 신청 및 문의 응대를 위해 필요한 최소한의 개인정보를 수집·이용합니다.",
+    "sections": [
+      { "title": "수집 항목", "body": "이름, 이메일, 연락처, 소속, 신청 또는 문의 내용 등 이용자가 직접 입력한 정보" },
+      { "title": "수집 목적", "body": "컨퍼런스 참가 신청 확인, 단체 참가 및 협력 문의 응대, VAN 리크루팅 및 연락" },
+      { "title": "보관 기간", "body": "수집 목적 달성 후 지체 없이 파기하며, 관계 법령상 보관이 필요한 경우 해당 기간 동안 보관합니다." },
+      { "title": "제3자 제공", "body": "VAN은 이용자의 동의 없이 개인정보를 제3자에게 제공하지 않습니다." },
+      { "title": "문의처", "body": "개인정보 관련 문의는 contact@vanconf.com으로 연락해 주세요." }
+    ]
+  },
+  "consent": {
+    "message": "이 사이트는 서비스 개선을 위해 방문 통계를 수집할 수 있습니다.",
+    "accept": "동의",
+    "decline": "거부"
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "body": "주소가 변경되었거나 아직 공개되지 않은 페이지입니다.",
+    "cta": "홈으로 이동"
+  }
+}

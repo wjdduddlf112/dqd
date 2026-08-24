@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "slug": "van-conference-2026",
+      "category": "CONFERENCE",
+      "date": "2026-09-12",
+      "title": "VAN Conference 2026: Questioning Innovation in an Era of Upheaval",
+      "excerpt": "VAN's flagship conference connecting technology, industry, policy, and society to discuss the next direction of innovation.",
+      "image": "/assets/images/archive-conference.svg",
+      "body": [
+        "VAN Conference 2026 asks what innovation requires when disruption becomes a constant condition rather than an exception. The conference connects technology, industry, policy, and society in one shared arena.",
+        "The program combines keynote sessions, panel discussions, and focused networking. Participants encounter perspectives beyond a single field and leave with practical insight shaped by multiple sectors.",
+        "VAN operates the conference as a starting point for future forums, partnerships, and collaborative projects."
+      ]
+    },
+    {
+      "slug": "future-policy-forum",
+      "category": "FORUM",
+      "date": "2026-04-18",
+      "title": "Future Policy Forum: New Generations and Public Agendas",
+      "excerpt": "A forum record exploring civic participation, public policy, and technological transition.",
+      "image": "/assets/images/archive-forum.svg",
+      "body": [
+        "Future Policy Forum focused on new ways to shape public agendas. Discussions explored how generational, technological, and regional perspectives can be reflected more carefully in policy conversations.",
+        "Participants considered cooperation models that reduce the distance between institutional language and field-level experience.",
+        "VAN will continue to host focused forums where policy, industry, and community perspectives meet."
+      ]
+    },
+    {
+      "slug": "innovation-brief-2026",
+      "category": "INSIGHTS",
+      "date": "2026-02-09",
+      "title": "Innovation Brief 2026: Execution Through Connection",
+      "excerpt": "An insight note on the conditions required to turn innovation discourse into practical cooperation.",
+      "image": "/assets/images/archive-insight.svg",
+      "body": [
+        "Innovation is no longer explained only by the internal capacity of a single organization. The ability to connect different fields, experiences, and networks shapes execution.",
+        "This brief outlines how VAN intends to create connections between people and institutions, ideas and implementation, through conferences and forums.",
+        "VAN Archive will collect not only event records but also observations and insights created through cooperation."
+      ]
+    },
+    {
+      "slug": "van-media-note",
+      "category": "MEDIA",
+      "date": "2025-11-21",
+      "title": "Media Note: From Conference to Continuous Discourse Platform",
+      "excerpt": "A note on VAN's media direction for sustaining discourse and cooperation beyond each event.",
+      "image": "/assets/images/archive-media.svg",
+      "body": [
+        "VAN Archive is designed as an editorial space, not a simple notice board. It carries questions raised at events into visible follow-up records.",
+        "Media partnerships, session summaries, interviews, and insight pieces will become important points of contact for VAN.",
+        "The archive serves as an official record through which participants and partners can continue to follow and join VAN's work."
+      ]
+    }
+  ]
+}
