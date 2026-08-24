@@ -9,14 +9,20 @@
   --muted: #596173;
   --line: rgba(20, 28, 48, 0.14);
   --line-dark: rgba(244, 242, 237, 0.18);
-  --violet: #7c5cfc;
-  --lavender: #a78bfa;
+  --violet: #2a475e;
+  --lavender: #66c0f4;
   --obsidian: #05070d;
   --charcoal: #10131d;
-  --champagne: #d7b46a;
-  --signal: #eaff5e;
-  --coral: #ff6547;
-  --cyan: #70e4ff;
+  --steam-bg: #171a21;
+  --steam-deep: #0e141b;
+  --steam-panel: #1b2838;
+  --steam-rail: #22354a;
+  --champagne: #c7a86b;
+  --signal: #66c0f4;
+  --coral: #c7a86b;
+  --cyan: #8fd3ff;
+  --font-body: Inter, "Pretendard", "SUIT", "Noto Sans KR", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Pretendard", "SUIT", "Noto Sans KR", Inter, ui-sans-serif, system-ui, sans-serif;
   --max: 1180px;
 }
 
@@ -32,7 +38,7 @@ body {
   margin: 0;
   background: var(--off-white);
   color: var(--ink);
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-body);
   line-height: 1.6;
 }
 
@@ -212,10 +218,9 @@ select {
   min-height: calc(100vh - 72px);
   align-items: stretch;
   background:
-    linear-gradient(110deg, rgba(5, 7, 13, 0.98), rgba(10, 15, 30, 0.92) 48%, rgba(5, 7, 13, 0.98)),
-    radial-gradient(circle at 76% 26%, rgba(112, 228, 255, 0.18), transparent 30%),
-    radial-gradient(circle at 35% 70%, rgba(255, 101, 71, 0.16), transparent 34%),
-    var(--obsidian);
+    linear-gradient(118deg, rgba(14, 20, 27, 0.99) 0%, rgba(27, 40, 56, 0.96) 48%, rgba(10, 16, 24, 0.99) 100%),
+    linear-gradient(180deg, rgba(102, 192, 244, 0.11), transparent 34%),
+    var(--steam-bg);
   isolation: isolate;
 }
 
@@ -229,13 +234,13 @@ select {
 }
 
 .campaign-hero::before {
-  inset: 6% 7% auto auto;
-  width: 44rem;
-  height: 44rem;
+  inset: 0 0 auto auto;
+  width: min(52vw, 760px);
+  height: 100%;
   background:
-    radial-gradient(circle, rgba(234, 255, 94, 0.18), rgba(234, 255, 94, 0) 55%),
-    radial-gradient(circle at 35% 35%, rgba(112, 228, 255, 0.14), transparent 48%);
-  filter: blur(2px);
+    linear-gradient(135deg, transparent 0 36%, rgba(102, 192, 244, 0.18) 36% 37%, transparent 37% 100%),
+    linear-gradient(112deg, transparent 0 50%, rgba(199, 168, 107, 0.12) 50% 51%, transparent 51% 100%);
+  opacity: 0.92;
 }
 
 .conference-hero::after {
@@ -274,25 +279,31 @@ select {
   max-width: 980px;
   margin: 0.7rem 0;
   color: var(--off-white);
-  font-size: clamp(4.4rem, 9vw, 9.4rem);
-  line-height: 0.9;
+  font-family: var(--font-display);
+  font-size: 8rem;
+  line-height: 0.94;
   letter-spacing: 0;
+  font-weight: 950;
+  text-wrap: balance;
+  word-break: keep-all;
 }
 
 .campaign-copy .hero-eyebrow {
   color: var(--signal);
   font-size: 0.9rem;
+  letter-spacing: 0;
 }
 
 .campaign-copy .hero-subtitle {
   color: var(--champagne);
-  font-size: clamp(1rem, 2vw, 1.55rem);
-  letter-spacing: 0.08em;
+  font-size: 1.32rem;
+  letter-spacing: 0;
+  font-weight: 850;
 }
 
 .campaign-lead {
   max-width: 780px;
-  color: rgba(244, 242, 237, 0.78);
+  color: rgba(244, 242, 237, 0.82);
   font-size: 1.1rem;
 }
 
@@ -300,12 +311,12 @@ select {
   position: relative;
   min-height: 560px;
   padding: 2rem;
-  color: var(--obsidian);
+  color: var(--off-white);
   background:
-    linear-gradient(180deg, rgba(244, 242, 237, 0.98), rgba(215, 180, 106, 0.92));
-  border: 1px solid rgba(244, 242, 237, 0.45);
+    linear-gradient(180deg, rgba(34, 53, 74, 0.96), rgba(23, 26, 33, 0.98));
+  border: 1px solid rgba(102, 192, 244, 0.28);
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.42);
-  transform: rotate(2deg);
+  transform: rotate(1deg);
 }
 
 .campaign-ticket::before,
@@ -316,7 +327,7 @@ select {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: var(--obsidian);
+  background: var(--steam-deep);
 }
 
 .campaign-ticket::before {
@@ -330,8 +341,8 @@ select {
 .campaign-ticket span {
   display: inline-block;
   padding: 0.45rem 0.6rem;
-  background: var(--obsidian);
-  color: var(--signal);
+  background: rgba(102, 192, 244, 0.14);
+  color: #dbeeff;
   font-size: 0.75rem;
   font-weight: 900;
 }
@@ -339,9 +350,11 @@ select {
 .campaign-ticket strong {
   display: block;
   margin: 2rem 0 0.5rem;
-  font-size: 6.2rem;
-  line-height: 0.85;
+  color: var(--off-white);
+  font-size: 5.6rem;
+  line-height: 0.88;
   font-weight: 950;
+  word-break: keep-all;
 }
 
 .campaign-ticket p {
@@ -356,7 +369,7 @@ select {
 }
 
 .campaign-ticket dt {
-  color: rgba(5, 7, 13, 0.62);
+  color: var(--cyan);
   font-size: 0.75rem;
   font-weight: 900;
 }
@@ -369,8 +382,9 @@ select {
 .campaign-ticket a {
   display: inline-flex;
   padding: 0.85rem 1rem;
-  background: var(--coral);
-  color: var(--obsidian);
+  background: rgba(102, 192, 244, 0.14);
+  color: var(--off-white);
+  border: 1px solid rgba(102, 192, 244, 0.32);
   text-decoration: none;
   font-weight: 950;
 }
@@ -385,8 +399,9 @@ select {
   gap: 2rem;
   overflow: hidden;
   padding: 0.8rem 0;
-  background: var(--signal);
-  color: var(--obsidian);
+  background: linear-gradient(90deg, rgba(34, 53, 74, 0.98), rgba(27, 40, 56, 0.98));
+  color: #dbeeff;
+  border-top: 1px solid rgba(102, 192, 244, 0.22);
   font-weight: 950;
   white-space: nowrap;
 }
@@ -404,16 +419,16 @@ select {
 .campaign-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  background: var(--obsidian);
+  background: var(--steam-deep);
   color: var(--off-white);
-  border-top: 1px solid rgba(244, 242, 237, 0.16);
-  border-bottom: 1px solid rgba(244, 242, 237, 0.16);
+  border-top: 1px solid rgba(102, 192, 244, 0.18);
+  border-bottom: 1px solid rgba(102, 192, 244, 0.18);
 }
 
 .campaign-strip div {
   min-height: 132px;
   padding: 1.4rem max(1rem, calc((100vw - var(--max)) / 8));
-  border-right: 1px solid rgba(244, 242, 237, 0.14);
+  border-right: 1px solid rgba(102, 192, 244, 0.14);
 }
 
 .campaign-strip span,
@@ -426,13 +441,14 @@ select {
 .campaign-strip strong {
   display: block;
   margin-top: 0.5rem;
-  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  font-size: 1.55rem;
   line-height: 1.05;
+  word-break: keep-all;
 }
 
 .campaign-overview {
   background:
-    linear-gradient(180deg, var(--obsidian), #111827);
+    linear-gradient(180deg, var(--steam-deep), var(--steam-bg) 58%, #101820);
 }
 
 .campaign-metrics {
@@ -441,22 +457,23 @@ select {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
   gap: 1px;
-  background: rgba(244, 242, 237, 0.16);
-  border: 1px solid rgba(244, 242, 237, 0.16);
+  background: rgba(102, 192, 244, 0.18);
+  border: 1px solid rgba(102, 192, 244, 0.18);
 }
 
 .campaign-metrics article {
   min-height: 210px;
   padding: 1.5rem;
-  background: rgba(244, 242, 237, 0.06);
+  background: rgba(27, 40, 56, 0.72);
 }
 
 .campaign-metrics strong {
   display: block;
   margin: 0.4rem 0;
   color: var(--off-white);
-  font-size: clamp(2.7rem, 5vw, 5.8rem);
+  font-size: 4.8rem;
   line-height: 0.9;
+  word-break: keep-all;
 }
 
 .campaign-metrics p {
@@ -466,7 +483,7 @@ select {
 .campaign-hero .campaign-copy h1 {
   max-width: 980px;
   color: var(--off-white);
-  font-size: clamp(4.4rem, 9vw, 9.4rem);
+  font-size: 8rem;
   line-height: 0.9;
 }
 
@@ -476,12 +493,13 @@ select {
 }
 
 .campaign-hero .button-light {
-  background: var(--signal);
-  color: var(--obsidian);
+  background: linear-gradient(135deg, #8fd3ff, #66c0f4 54%, #2a475e);
+  color: #06111b;
 }
 
 .campaign-hero .button-outline {
-  border-color: rgba(244, 242, 237, 0.55);
+  border-color: rgba(102, 192, 244, 0.42);
+  color: var(--off-white);
 }
 
 .hero-inner {
@@ -1457,6 +1475,15 @@ legend {
     padding: 4.5rem 0 5rem;
   }
 
+  .campaign-copy h1,
+  .campaign-hero .campaign-copy h1 {
+    font-size: 5.6rem;
+  }
+
+  .campaign-metrics strong {
+    font-size: 3.8rem;
+  }
+
   .campaign-ticket {
     min-height: 0;
     transform: none;
@@ -1512,11 +1539,27 @@ legend {
   }
 
   .campaign-copy h1 {
-    font-size: 4rem;
+    font-size: 3.35rem;
+  }
+
+  .campaign-hero .campaign-copy h1 {
+    font-size: 3.35rem;
+  }
+
+  .campaign-copy .hero-subtitle {
+    font-size: 1.02rem;
   }
 
   .campaign-ticket strong {
-    font-size: 4rem;
+    font-size: 3.6rem;
+  }
+
+  .campaign-strip strong {
+    font-size: 1.28rem;
+  }
+
+  .campaign-metrics strong {
+    font-size: 3.1rem;
   }
 
   .campaign-strip,
