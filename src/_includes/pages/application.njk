@@ -1,12 +1,13 @@
 <section class="sub-hero">
   <span>APPLICATION</span>
-  <h1>Application</h1>
-  <p>{{ t.application.intro }}</p>
+  <h1>{{ "어떤 방식으로 VAN과 함께하시겠습니까?" if locale == "ko" else "How would you like to join VAN?" }}</h1>
+  <p>{{ t["application"].intro }}</p>
 </section>
+
 <section class="section ivory">
   <div class="application-grid">
-    {% for item in t.application.types %}
-      <button class="application-card" type="button" data-application-open="{{ item.id }}">
+    {% for item in t["application"].types %}
+      <button class="application-card" type="button" data-application-start="{{ item.id }}">
         <span>{{ item.title }}</span>
         <h2>{{ item.label }}</h2>
         <p>{{ item.description }}</p>
@@ -14,24 +15,123 @@
     {% endfor %}
   </div>
 </section>
-<section class="form-drawer" data-application-drawer hidden>
-  <div class="form-panel" role="dialog" aria-modal="true" aria-labelledby="application-title">
-    <button class="close-button" type="button" data-form-close aria-label="Close">×</button>
-    <h2 id="application-title">{{ t.application.form.title }}</h2>
-    <form data-application-form novalidate>
-      <input type="hidden" name="applicationType" data-application-type value="individual">
-      <label>Organization<input name="organization" required></label>
-      <label>Name<input name="name" required></label>
-      <label>Email<input type="email" name="email" required></label>
-      <label>Phone<input name="phone"></label>
-      <label>Message<textarea name="message" rows="5" required></textarea></label>
-      <label class="check-line"><input type="checkbox" name="agreement" required> <span>{{ t.application.form.agreement }} <a href="{{ t.prefix }}/privacy/">({{ t.labels.privacy }})</a></span></label>
-      <p class="form-status" data-form-status aria-live="polite"></p>
-      <button class="button button-dark" type="submit" disabled>{{ t.application.form.submit }}</button>
-    </form>
-    <div class="success-state" data-success-state hidden>
-      <h3>{{ t.application.form.success }}</h3>
-      <button class="button button-dark" type="button" data-form-close>OK</button>
-    </div>
+
+<section class="section application-flow" data-application-flow hidden>
+  <div class="section-head">
+    <span>APPLICATION FLOW</span>
+    <h2 data-flow-title>Application</h2>
+    <p>{{ "단계별 입력 후 마지막 화면에서 확인 및 동의를 진행합니다." if locale == "ko" else "Complete the steps, then confirm and agree on the final screen." }}</p>
   </div>
+
+  {% set flowMap = [
+    {
+      id: "individual",
+      title: "Individual Application",
+      steps: [
+        { label: "기본 정보" if locale == "ko" else "Basic Info", fields: [
+          { name: "name", label: "Name", type: "text", required: true },
+          { name: "email", label: "Email", type: "email", required: true },
+          { name: "phone", label: "Phone", type: "text", required: true }
+        ] },
+        { label: "참가 정보" if locale == "ko" else "Attendance Info", fields: [
+          { name: "organization", label: "Organization", type: "text", required: true },
+          { name: "role", label: "Position / Role", type: "text", required: true }
+        ] },
+        { label: "관심 프로그램 / Networking" if locale == "ko" else "Program / Networking", fields: [
+          { name: "interest", label: "Interested Session", type: "select", options: ["Session 01", "Session 02", "Roundtable", "Networking"], required: true },
+          { name: "networking", label: "Networking Goal", type: "textarea", required: true }
+        ] },
+        { label: "확인 및 동의" if locale == "ko" else "Confirm", fields: [
+          { name: "message", label: "Message", type: "textarea", required: false },
+          { name: "agreement", label: t["application"]["form"]["agreement"], type: "checkbox", required: true }
+        ] }
+      ]
+    },
+    {
+      id: "group",
+      title: "Group Application",
+      steps: [
+        { label: "단체 정보" if locale == "ko" else "Group Info", fields: [
+          { name: "organization", label: "Organization", type: "text", required: true },
+          { name: "groupType", label: "Organization Type", type: "text", required: true }
+        ] },
+        { label: "담당자" if locale == "ko" else "Contact Person", fields: [
+          { name: "name", label: "Name", type: "text", required: true },
+          { name: "email", label: "Email", type: "email", required: true },
+          { name: "phone", label: "Phone", type: "text", required: true }
+        ] },
+        { label: "참가 규모" if locale == "ko" else "Group Size", fields: [
+          { name: "attendees", label: "Expected Attendees", type: "number", required: true },
+          { name: "seats", label: "Seat Request", type: "text", required: true }
+        ] },
+        { label: "참가 목적" if locale == "ko" else "Purpose", fields: [
+          { name: "purpose", label: "Participation Purpose", type: "textarea", required: true }
+        ] },
+        { label: "확인" if locale == "ko" else "Confirm", fields: [
+          { name: "agreement", label: t["application"]["form"]["agreement"], type: "checkbox", required: true }
+        ] }
+      ]
+    },
+    {
+      id: "recruiting",
+      title: "VAN Recruiting",
+      steps: [
+        { label: "지원자 정보" if locale == "ko" else "Applicant Info", fields: [
+          { name: "name", label: "Name", type: "text", required: true },
+          { name: "email", label: "Email", type: "email", required: true }
+        ] },
+        { label: "관심 분야" if locale == "ko" else "Area of Interest", fields: [
+          { name: "field", label: "Interested Area", type: "select", options: ["Conference Planning", "Content / Archive", "Partnership", "Operations"], required: true }
+        ] },
+        { label: "경험 / 자기소개" if locale == "ko" else "Experience / Introduction", fields: [
+          { name: "experience", label: "Experience", type: "textarea", required: true },
+          { name: "introduction", label: "Introduction", type: "textarea", required: true }
+        ] },
+        { label: "Portfolio / Link", fields: [
+          { name: "portfolio", label: "Portfolio or Link", type: "url", required: false }
+        ] },
+        { label: "확인" if locale == "ko" else "Confirm", fields: [
+          { name: "agreement", label: t["application"]["form"]["agreement"], type: "checkbox", required: true }
+        ] }
+      ]
+    }
+  ] %}
+
+  {% for flow in flowMap %}
+    <form class="multi-step-form" data-application-form="{{ flow.id }}" data-title="{{ flow.title }}" hidden novalidate>
+      <input type="hidden" name="applicationType" value="{{ flow.id }}">
+      <div class="step-indicator">
+        {% for step in flow.steps %}
+          <span data-step-dot>{{ loop.index }}</span>
+        {% endfor %}
+      </div>
+      {% for step in flow.steps %}
+        <fieldset data-step hidden>
+          <legend>{{ step.label }}</legend>
+          {% for field in step.fields %}
+            {% if field.type == "textarea" %}
+              <label>{{ field.label }}<textarea name="{{ field.name }}" rows="5" {{ "required" if field.required }}></textarea></label>
+            {% elif field.type == "select" %}
+              <label>{{ field.label }}<select name="{{ field.name }}" {{ "required" if field.required }}>{% for option in field.options %}<option>{{ option }}</option>{% endfor %}</select></label>
+            {% elif field.type == "checkbox" %}
+              <label class="check-line"><input type="checkbox" name="{{ field.name }}" {{ "required" if field.required }}> <span>{{ field.label }} <a href="{{ t.prefix }}/privacy/">({{ t.labels["privacy"] }})</a></span></label>
+            {% else %}
+              <label>{{ field.label }}<input type="{{ field.type }}" name="{{ field.name }}" {{ "required" if field.required }}></label>
+            {% endif %}
+          {% endfor %}
+        </fieldset>
+      {% endfor %}
+      <p class="form-status" data-application-status aria-live="polite"></p>
+      <div class="flow-actions">
+        <button class="button button-ghost dark-text" type="button" data-back>BACK</button>
+        <button class="button button-dark" type="button" data-next>NEXT</button>
+        <button class="button button-dark" type="submit" data-submit hidden>{{ t["application"]["form"]["submit"] }}</button>
+      </div>
+    </form>
+  {% endfor %}
+</section>
+
+<section class="section success-state" data-application-success hidden>
+  <h2>{{ t["application"]["form"]["success"] }}</h2>
+  <a class="button button-dark" href="{{ t.prefix }}/conference/2026/">{{ t.labels.viewConference }}</a>
 </section>

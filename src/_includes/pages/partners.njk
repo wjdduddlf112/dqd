@@ -4,9 +4,21 @@
   <h1>Partners</h1>
   <p>{{ t.partnersPage.intro }}</p>
 </section>
+<section class="section">
+  {{ card.sectionKicker("Cooperation Models", "함께 만들 수 있는 방식" if locale == "ko" else "Ways to Work Together", "VAN은 파트너의 목적에 맞춰 공동 기획, 후원, 초청, 미디어 협력을 구체적인 운영 모델로 설계합니다." if locale == "ko" else "VAN turns co-planning, sponsorship, invitations, and media cooperation into concrete operating models aligned with each partner's purpose.") }}
+  <div class="feature-grid">
+    {% for item in t.partnersPage.models %}
+      <article>
+        <span>0{{ loop.index }}</span>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.body }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
 {% for group in t.partnersPage.categories %}
 <section class="section {{ 'ivory' if loop.index % 2 == 1 else '' }}">
-  {{ card.sectionKicker(group.title, group.title, "로고 이미지는 src/assets/images에서 교체하고 데이터 파일에서 이름을 관리합니다.") }}
+  {{ card.sectionKicker(group.title, group.title, "로고 이미지는 src/assets/images에서 교체하고 데이터 파일에서 이름을 관리합니다." if locale == "ko" else "Logo images can be replaced in src/assets/images, while names are managed in data files.") }}
   <div class="logo-grid">
     {% for name in group.items %}
       {{ card.logoCard({ name: name, tier: group.title }) }}
@@ -17,7 +29,7 @@
 <section class="cta-band">
   <div>
     <span>Work with VAN</span>
-    <h2>공동 개최, 후원, 초청, 미디어 협력을 제안하세요</h2>
+    <h2>{{ "공동 개최, 후원, 초청, 미디어 협력을 제안하세요" if locale == "ko" else "Propose co-hosting, sponsorship, invitations, or media cooperation" }}</h2>
   </div>
   <a class="button button-light" href="{{ t.prefix }}/contact/">{{ t.labels.contactUs }}</a>
 </section>

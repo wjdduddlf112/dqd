@@ -12,6 +12,7 @@
 - 빌드 결과물: `_site/`
 - 한국어 URL: `/`
 - 영어 URL: `/en/`
+- 페이지별 JavaScript: `src/assets/js/navigation.js`, `conference.js`, `archive.js`, `application.js`, `contact.js`, `modal.js`, `consent.js`
 
 주요 페이지:
 
@@ -88,9 +89,19 @@ DNS 예시:
 
 `src/assets/js/forms.js`의 `submitApplication(payload)` 함수가 현재 mock success를 반환합니다. 실제 API가 준비되면 이 함수 내부만 교체하면 됩니다.
 
+현재 Application 페이지는 다음 flow를 지원합니다.
+
+- Individual Application: 기본 정보 → 참가 정보 → 관심 프로그램 / Networking → 확인 및 동의
+- Group Application: 단체 정보 → 담당자 → 참가 규모 → 참가 목적 → 확인
+- VAN Recruiting: 지원자 정보 → 관심 분야 → 경험 / 자기소개 → Portfolio / Link → 확인
+
+`/application/?type=individual`, `/application/?type=group`, `/application/?type=recruiting` query parameter로 특정 flow를 바로 열 수 있습니다.
+
 ## 9. Contact backend 연결 위치
 
 `src/assets/js/forms.js`의 `submitContact(payload)` 함수가 현재 mock success를 반환합니다. 실제 문의 API가 준비되면 이 함수 내부만 교체하면 됩니다.
+
+Contact 페이지는 `/contact/?type=sponsorship`처럼 query parameter를 받아 Inquiry Type을 자동 선택합니다. 지원 alias는 `conference`, `forum`, `sponsorship`, `invitation`, `partnership`, `media`, `general`입니다.
 
 ## 10. 애널리틱스 스크립트 연결 위치
 
@@ -114,7 +125,54 @@ if (hasAnalyticsConsent()) {
 4. `src/sitemap.njk`에 새 URL을 추가합니다.
 5. Archive에 2027 게시물을 추가하려면 `src/_data/ko/archive.json`, `src/_data/en/archive.json`에 항목을 추가합니다.
 
-## 13. 구현 중 임의로 결정한 사항
+## 13. Archive 추가 방법
+
+`src/_data/ko/archive.json`, `src/_data/en/archive.json`의 `items` 배열에 다음 필드를 가진 항목을 추가합니다.
+
+- `slug`
+- `category`
+- `date`
+- `title`
+- `excerpt`
+- `image`
+- `body`
+
+빌드 시 `/archive/{slug}/`, `/en/archive/{slug}/` 상세 페이지가 자동 생성됩니다.
+
+## 14. 현재 구현된 주요 인터랙션
+
+- sticky header 및 transparent → solid transition
+- desktop dropdown navigation
+- mobile hamburger open / outside click / ESC close
+- current page active state
+- conference sub-navigation 및 scroll spy
+- program accordion detail
+- speaker / VVIP / alumni tabs
+- speaker profile modal
+- sponsors / partners tabs
+- archive category filter
+- archive title / excerpt search
+- application multi-step flow
+- application validation 및 mock success
+- contact type card selection
+- contact query parameter 자동 선택
+- contact validation 및 mock success
+- KR / EN 대응 URL 이동
+- cookie consent banner
+- back-to-top button
+- restrained reveal animation
+
+## 15. 운영자가 교체해야 하는 실제 정보
+
+- 실제 연사 / VVIP / Alumni 이름, 소속, 직책, 사진
+- 실제 Representative Team 정보
+- 실제 Sponsor / Partner / Supporting Organization / Media Partner 로고와 명칭
+- 숙명여자대학교 눈꽃광장홀의 최종 교통 안내 및 지도 링크
+- 실제 SNS URL
+- 실제 Application / Contact backend endpoint
+- 개인정보처리방침 최종 법무 검토 문구
+
+## 16. 구현 중 임의로 결정한 사항
 
 - 실제 연사, VVIP, Alumni, Representative Team 데이터가 없어 자연스러운 placeholder 이름과 역할을 사용했습니다.
 - 실제 파트너 로고가 없어 generic logo placeholder를 사용했습니다.

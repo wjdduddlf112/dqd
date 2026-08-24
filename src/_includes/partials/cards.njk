@@ -1,12 +1,26 @@
 {% macro personCard(person) %}
-<article class="person-card">
-  <img src="/assets/images/portrait-placeholder.svg" width="320" height="320" loading="lazy" alt="{{ person.name }} portrait placeholder">
+{% set portrait = person.image or "/assets/images/portrait-placeholder.svg" %}
+<button class="person-card profile-card" type="button"
+  data-profile
+  data-name="{{ person.name }}"
+  data-organization="{{ person.organization or '' }}"
+  data-position="{{ person.position }}"
+  data-category="{{ person.category or 'PROFILE' }}"
+  data-session="{{ person.session or 'TBA' }}"
+  data-image="{{ portrait }}"
+  data-bio="{{ person.bio or '' }}">
+  <img src="{{ portrait }}" width="320" height="320" loading="lazy" alt="{{ person.name }} portrait placeholder">
   <div>
+    <span>{{ person.category or "PROFILE" }}</span>
     <h3>{{ person.name }}</h3>
     <p>{{ person.organization or person.position }}</p>
     <span>{{ person.position }}</span>
+    {% if person.bio %}
+      <p class="bio">{{ person.bio }}</p>
+    {% endif %}
+    <strong class="view-profile">VIEW PROFILE</strong>
   </div>
-</article>
+</button>
 {% endmacro %}
 
 {% macro logoCard(item) %}

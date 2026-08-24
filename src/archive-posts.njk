@@ -9,4 +9,5 @@ eleventyComputed:
   locale: "{{ post.locale }}"
   pageKey: archive
 ---
+{% set t = locales[locale] %}
 {% include "pages/archive-detail.njk" %}

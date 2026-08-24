@@ -73,42 +73,75 @@
     "subtitle": "THE ARENA OF INNOVATION",
     "date": "2026.09.12 SAT",
     "venue": "Snowflake Square Hall, Sookmyung Women's University",
-    "summary": "VAN Conference 2026 asks what innovation means when technology, industry, policy, politics, and society are changing at once.",
+    "summary": "VAN Conference 2026 asks what innovation means when technology, industry, policy, politics, and society are changing at once. It is not a simple trend showcase, but an official arena where decision makers and new generations form practical cooperation agendas around shared questions.",
+    "narrative": [
+      "Innovation in 2026 can no longer be explained only by the adoption of a technology or the launch of a product. Artificial intelligence, platform transition, geopolitical tension, public policy reform, and generational change are acting at the same time, requiring companies and institutions to make more complex decisions.",
+      "VAN Conference 2026 brings that complexity onto one stage. Technology experts, industry leaders, policy researchers, public-sector stakeholders, media, and new generations describe problems in their own languages and search for cooperation where those languages meet.",
+      "The conference does not package the future as easy optimism. It reads the structure of change carefully. Participants gain a framework for interpreting transition, practical units of action for organizations, and a network that continues after the event."
+    ],
     "overview": [
       { "label": "Date", "value": "2026.09.12 SAT" },
       { "label": "Venue", "value": "Snowflake Square Hall, Sookmyung Women's University" },
-      { "label": "Format", "value": "Keynote · Panel · Networking" },
-      { "label": "Audience", "value": "Experts, companies, institutions, and new generations" }
+      { "label": "Format", "value": "Keynote · Panel · Forum · Networking" },
+      { "label": "Audience", "value": "Experts, companies, institutions, organizations, media, and new generations" }
+    ],
+    "pillars": [
+      {
+        "title": "Technology as Public Agenda",
+        "body": "AI and digital transition are no longer topics for technology departments alone. They must be treated as public agendas that reshape policy, industry strategy, education, work, and media."
+      },
+      {
+        "title": "Industry Beyond Efficiency",
+        "body": "Beyond efficiency-driven innovation, the conference discusses industrial strategies and cooperation structures that help organizations build trust and long-term influence."
+      },
+      {
+        "title": "New Generation Leadership",
+        "body": "New generations are not simply an audience. They are co-designers of the agenda. VAN clarifies how future generations can participate in policy, industry, and social discourse."
+      }
     ],
     "theme": [
       "Structural changes created by technology across industry and public agendas",
       "How policy, politics, and social discourse meet new execution models",
       "Conditions that help new generations turn questions into cooperation"
     ],
+    "audience": [
+      { "title": "Corporate and startup leaders", "body": "Executives and strategy, public affairs, partnership, and brand teams seeking to read new markets and policy environments." },
+      { "title": "Institutional and public-sector stakeholders", "body": "Teams that need to understand how technology and social change affect public agendas and cross-sector cooperation." },
+      { "title": "Researchers, experts, and media", "body": "Specialists who study, advise, or cover the intersections of industry, policy, and society." },
+      { "title": "New generations", "body": "Participants who want to join future agendas, connect directly with field leaders, and find opportunities inside the VAN network." }
+    ],
+    "outcomes": [
+      "A shared language and discussion framework for reading an era of upheaval",
+      "Exploration of cooperation among companies, institutions, experts, and new generations",
+      "Official contact points for follow-up forums, co-planning, invitations, sponsorship, and media cooperation",
+      "Continued accumulation of insights and records through VAN Archive"
+    ],
     "program": [
-      { "time": "10:00", "track": "Opening", "title": "Opening Address", "description": "Introducing the central question and flow of VAN Conference 2026." },
-      { "time": "10:30", "track": "Keynote", "title": "Innovation in an Era of Upheaval", "description": "Redefining innovation across technology, industry, and policy change." },
-      { "time": "13:00", "track": "Panel", "title": "THE ARENA OF INNOVATION", "description": "A public discussion where perspectives from different fields meet." },
-      { "time": "15:30", "track": "Forum", "title": "Next Generation Roundtable", "description": "A focused session connecting new generations with institutions and companies." },
-      { "time": "17:00", "track": "Networking", "title": "VAN Partnership Reception", "description": "Networking for sponsorship, co-hosting, invitations, and media cooperation." }
+      { "time": "10:00", "track": "Opening", "title": "Opening Address", "subtitle": "The conference question and flow of the day", "description": "Introducing the central question of VAN Conference 2026, why VAN is expanding the conference into a long-term platform, and how the day will unfold.", "people": "VAN Organizing Committee", "format": "Opening remarks", "duration": "30 min", "questions": ["Why question innovation again now?", "How does VAN connect the event to follow-up cooperation?", "How can participants take part in the sessions?"] },
+      { "time": "10:30", "track": "Session 01", "title": "Technology Innovation — Asking the Future from the Present", "subtitle": "2026 Korea Technology Strategy Meeting", "description": "A keynote on redefining innovation when technology, industry, and policy change at the same time. The session focuses on conditions that help organizations and society move, not short-term buzzwords.", "people": "Doyoon Kim · Jiwon Lee", "format": "Keynote + moderated response", "duration": "65 min", "questions": ["What should technology strategy be based on after AI?", "Where do public agendas and industry strategies conflict or meet?", "What structure helps future generations participate in technology discourse?"] },
+      { "time": "11:40", "track": "Insight Talk", "title": "Where Technology, Policy, and Generations Meet", "subtitle": "A sharp insight session for the transition era", "description": "A compact session on how AI, digital platforms, public agendas, and new modes of generational participation are placing pressure on one another.", "people": "Harin Jung", "format": "Insight talk", "duration": "35 min", "questions": ["What social sensitivity does technological change require?", "How should policy and media explain transition?", "What language do new generations use to question the future?"] },
+      { "time": "13:00", "track": "Session 02", "title": "Korea 2050 Future Election", "subtitle": "Future scenarios where politics, policy, and technology meet", "description": "A public discussion where corporate, institutional, research, media, and community perspectives meet on one stage. The panel addresses both expectation and anxiety around innovation.", "people": "Seojun Park · Harin Jung · Special Guest", "format": "Panel discussion", "duration": "80 min", "questions": ["On what technological environment will the politics of 2050 be formed?", "How will future generations participate in public decision-making?", "What responsibility do companies and institutions hold in public discourse?"] },
+      { "time": "14:30", "track": "Breakout Forum", "title": "Industry · Policy · Society Labs", "subtitle": "Finding agendas for follow-up forums", "description": "Small-group forums where participants discuss industry strategy, policy agendas, social acceptance, and generational participation. The strongest topics may become future VAN Forums.", "people": "Forum Facilitators", "format": "Small-group forum", "duration": "50 min", "questions": ["Which topics can become follow-up forums?", "What resources can participants and partners provide?", "What is the smallest executable unit of cooperation?"] },
+      { "time": "15:30", "track": "Roundtable", "title": "Next Generation Roundtable", "subtitle": "A conversation between new generations and decision makers", "description": "A roundtable where new generations and institutional or corporate stakeholders exchange questions. Participants learn how field-level decision structures work, while partners hear the concerns of future leaders.", "people": "VAN Youth Delegates · Partner Representatives", "format": "Roundtable", "duration": "60 min", "questions": ["What do new generations see as the most urgent agenda?", "How can institutions and companies open better conversations?", "What participation opportunities can the VAN network create?"] },
+      { "time": "17:00", "track": "Session 03", "title": "Networking / Closing Program", "subtitle": "VAN Partnership Reception", "description": "Official networking for sponsorship, co-hosting, invitations, media cooperation, and follow-up forum planning. It is designed to create contact points that continue after the event.", "people": "All Participants", "format": "Networking + closing", "duration": "70 min", "questions": ["Which cooperation proposals should continue?", "How should follow-up meetings and forums be structured?", "What should be recorded in VAN Archive?"] }
     ],
     "speakers": [
-      { "name": "Doyoon Kim", "organization": "VAN Invited Speaker", "position": "Technology Strategy Lead" },
-      { "name": "Jiwon Lee", "organization": "Public Innovation Lab", "position": "Policy Researcher" },
-      { "name": "Seojun Park", "organization": "Future Industry Forum", "position": "Managing Partner" },
-      { "name": "Harin Jung", "organization": "Next Society Institute", "position": "Director" }
+      { "name": "Doyoon Kim", "organization": "VAN Invited Speaker", "position": "Technology Strategy Lead", "category": "SPEAKERS", "session": "Session 01", "image": "/assets/images/portrait-placeholder.svg", "bio": "Placeholder for an invited speaker on how AI and digital transition shape industrial strategy." },
+      { "name": "Jiwon Lee", "organization": "Public Innovation Lab", "position": "Policy Researcher", "category": "SPEAKERS", "session": "Session 01", "image": "/assets/images/portrait-02.svg", "bio": "Placeholder for a policy speaker studying the intersection of technology change and public agendas." },
+      { "name": "Seojun Park", "organization": "Future Industry Forum", "position": "Managing Partner", "category": "SPEAKERS", "session": "Session 02", "image": "/assets/images/portrait-03.svg", "bio": "Placeholder for a speaker addressing innovation through industry transition, partnerships, and investment." },
+      { "name": "Harin Jung", "organization": "Next Society Institute", "position": "Director", "category": "SPEAKERS", "session": "Insight Talk", "image": "/assets/images/portrait-04.svg", "bio": "Placeholder for a speaker connecting generational change with social discourse and conference continuity." }
     ],
     "guests": [
-      { "name": "VVIP GUEST", "organization": "Partner Institution", "position": "Representative" },
-      { "name": "SPECIAL GUEST", "organization": "Corporate Partner", "position": "Executive" },
-      { "name": "INVITED GUEST", "organization": "Media Partner", "position": "Editor" }
+      { "name": "VVIP GUEST", "organization": "Partner Institution", "position": "Representative", "category": "VVIP", "session": "Opening Address", "image": "/assets/images/portrait-05.svg", "bio": "Placeholder for a VVIP representing an official invited institution." },
+      { "name": "SPECIAL GUEST", "organization": "Corporate Partner", "position": "Executive", "category": "VVIP", "session": "Session 02", "image": "/assets/images/portrait-06.svg", "bio": "Placeholder for a guest connecting industry and innovation from a corporate partner perspective." },
+      { "name": "INVITED GUEST", "organization": "Media Partner", "position": "Editor", "category": "VVIP", "session": "Networking", "image": "/assets/images/portrait-02.svg", "bio": "Placeholder for a guest discussing media cooperation and archive records." }
     ],
     "alumni": [
-      { "name": "ALUMNI NAME", "organization": "Previous VAN Forum", "position": "Speaker Alumni" },
-      { "name": "ALUMNI NAME", "organization": "VAN Network", "position": "Program Contributor" },
-      { "name": "ALUMNI NAME", "organization": "Partner Community", "position": "Advisor" }
+      { "name": "ALUMNI NAME", "organization": "Previous VAN Forum", "position": "Speaker Alumni", "category": "ALUMNI", "session": "Previous Forum", "image": "/assets/images/portrait-03.svg", "bio": "Placeholder for an alumni participant from a previous VAN Forum." },
+      { "name": "ALUMNI NAME", "organization": "VAN Network", "position": "Program Contributor", "category": "ALUMNI", "session": "Archive Interview", "image": "/assets/images/portrait-04.svg", "bio": "Placeholder for an alumni contributor to VAN programming and network growth." },
+      { "name": "ALUMNI NAME", "organization": "Partner Community", "position": "Advisor", "category": "ALUMNI", "session": "Advisory Network", "image": "/assets/images/portrait-05.svg", "bio": "Placeholder for an alumni advisor connecting partner communities with follow-up cooperation." }
     ],
-    "venueDetail": "Snowflake Square Hall at Sookmyung Women's University provides strong accessibility and a stable conference environment in central Seoul.",
+    "venueDetail": "Snowflake Square Hall at Sookmyung Women's University provides strong accessibility and a stable conference environment in central Seoul. VAN Conference 2026 is planned around the main hall and participant flow so that talks, panels, forums, and networking can continue naturally.",
     "sponsors": [
       { "name": "Sponsor Alpha", "tier": "Lead Sponsor" },
       { "name": "Sponsor Beta", "tier": "Official Sponsor" },
@@ -129,21 +162,33 @@
     ]
   },
   "home": {
-    "aboutPreview": "VAN plans and hosts conferences and forums that connect people and institutions across technology, industry, policy, politics, and society.",
+    "aboutPreview": "VAN plans and hosts conferences and forums that connect people and institutions across technology, industry, policy, politics, and society. Beyond one-time events, VAN aims to operate as a long-term platform for follow-up forums, invitations, co-hosting, media records, and cooperation.",
     "previous": [
       { "title": "Future Policy Forum", "year": "2026", "type": "FORUM" },
       { "title": "Innovation Brief Session", "year": "2026", "type": "INSIGHTS" },
       { "title": "VAN Network Roundtable", "year": "2025", "type": "FORUM" }
     ],
-    "join": "Receive updates on VAN's next conferences, forums, and partnership opportunities."
+    "join": "Receive updates on VAN's next conferences, forums, and partnership opportunities.",
+    "capabilities": [
+      { "title": "CONFERENCE", "body": "Designing major conferences around agendas that mark social transition." },
+      { "title": "FORUM", "body": "Expanding industry, policy, and social agendas through smaller, deeper discussions." },
+      { "title": "NETWORK", "body": "Connecting experts, institutions, companies, media, and new generations over time." },
+      { "title": "COLLABORATION", "body": "Creating practical contact points through co-hosting, sponsorship, invitations, and media work." }
+    ],
+    "workItems": [
+      { "title": "Joint Conference", "body": "Co-plan a new official conference with VAN.", "href": "/en/contact/?type=conference" },
+      { "title": "Joint Forum", "body": "Host a focused forum around a specific agenda.", "href": "/en/contact/?type=forum" },
+      { "title": "Sponsorship", "body": "Design sponsorship and participant experience around brand goals.", "href": "/en/contact/?type=sponsorship" },
+      { "title": "Invitation / Partnership", "body": "Propose invitations, institutional cooperation, or media collaboration.", "href": "/en/contact/?type=invitation" }
+    ]
   },
   "about": {
-    "intro": "VAN is an independent planning and cooperation platform connecting experts, companies, institutions, organizations, and new generations through conferences and forums.",
+    "intro": "VAN is an independent planning and cooperation platform connecting experts, companies, institutions, organizations, and new generations through conferences and forums. VAN brings fast-changing agendas into public settings and designs cooperation and records that continue after each event.",
     "sections": [
-      { "title": "Who We Are", "body": "VAN identifies necessary questions in moments of change and designs public settings where people and organizations can work through them together." },
-      { "title": "What We Do", "body": "We plan conferences, forums, roundtables, and editorial content that create points of contact between industry, policy, technology, and society." },
-      { "title": "Our Network", "body": "VAN's network includes experts, companies, institutions, media, and communities, expanding through co-hosting, sponsorship, invitations, and advisory cooperation." },
-      { "title": "Our Activities", "body": "Our activities include official conferences, field-specific forums, cooperation programs, and archive publications." }
+      { "title": "Who We Are", "body": "VAN identifies necessary questions in moments of change and designs public settings where people and organizations can work through them together. We do not remain inside a single industry event format; we create places where different fields can meet." },
+      { "title": "What We Do", "body": "We plan conferences, forums, roundtables, and editorial content that create points of contact between industry, policy, technology, and society. Before events, we design agendas and partners; after events, we continue discussions through archives and cooperation." },
+      { "title": "Our Network", "body": "VAN's network includes experts, companies, institutions, media, and communities, expanding through co-hosting, sponsorship, invitations, and advisory cooperation. Participants are connected as contributors to the next agenda, not only as an audience." },
+      { "title": "Our Activities", "body": "Our activities include official conferences, field-specific forums, cooperation programs, and archive publications. VAN focuses on building a sustainable flow of discourse and execution rather than one-time events." }
     ],
     "team": [
       { "name": "NAME", "position": "Founder / Director" },
@@ -164,10 +209,23 @@
       "submit": "Submit Application",
       "success": "Your application has been received. The VAN team will review it and follow up.",
       "agreement": "I agree to the collection and use of personal information"
-    }
+    },
+    "reasons": [
+      "When you want to co-host a new conference or forum",
+      "When you are considering sponsorship for a VAN event",
+      "When you want to invite VAN or people in the VAN network",
+      "When you want to propose institutional, corporate, or organizational cooperation",
+      "When you have media coverage or content collaboration inquiries"
+    ]
   },
   "partnersPage": {
-    "intro": "VAN expands its cooperation network through co-hosted conferences, co-hosted forums, sponsorship, event participation requests, invitations, institutional partnerships, and media inquiries.",
+    "intro": "VAN expands its cooperation network through co-hosted conferences, co-hosted forums, sponsorship, event participation requests, invitations, institutional partnerships, and media inquiries. Partnership is not limited to logo placement; it includes agenda co-design, participant experience, follow-up content, and network formation.",
+    "models": [
+      { "title": "Co-hosted Conference", "body": "A model in which VAN and partners jointly design the theme, speakers, and participant experience." },
+      { "title": "Forum Partnership", "body": "Focused cooperation for smaller forums or roundtables on specific industry, policy, or social agendas." },
+      { "title": "Sponsorship", "body": "Purpose-built sponsorship packages including brand presence, invited sessions, networking, and archive content." },
+      { "title": "Invitation & Media", "body": "Requests for VAN or VAN network speakers, interviews, coverage, and co-produced media projects." }
+    ],
     "categories": [
       { "title": "Sponsors", "items": ["Sponsor Alpha", "Sponsor Beta", "Sponsor Gamma", "Sponsor Delta"] },
       { "title": "Partners", "items": ["Partner One", "Partner Two", "Partner Three", "Partner Four"] },

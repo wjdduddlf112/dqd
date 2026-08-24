@@ -51,6 +51,60 @@
         "Media partnerships, session summaries, interviews, and insight pieces will become important points of contact for VAN.",
         "The archive serves as an official record through which participants and partners can continue to follow and join VAN's work."
       ]
+    },
+    {
+      "slug": "conference-design-note",
+      "category": "INSIGHTS",
+      "date": "2025-10-12",
+      "title": "Conference Design Note: Turning Agendas into Events",
+      "excerpt": "How VAN connects themes, people, space, and follow-up records in conference planning.",
+      "image": "/assets/images/archive-insight.svg",
+      "body": ["A strong conference begins with the structure of an agenda, not only a schedule.", "VAN designs thematic tension, participant roles, and follow-up cooperation together.", "This note is an early planning reference for future co-hosting partners."]
+    },
+    {
+      "slug": "partner-roundtable-brief",
+      "category": "NEWS",
+      "date": "2025-09-03",
+      "title": "Partner Roundtable Brief: Reviewing Cooperation Models",
+      "excerpt": "A brief on sponsorship, co-hosting, invitation, and media cooperation models.",
+      "image": "/assets/images/archive-conference.svg",
+      "body": ["VAN treats partnership as agenda co-design, not only logo placement.", "The roundtable reviewed operating models by cooperation purpose.", "These models inform the partners page and contact flow."]
+    },
+    {
+      "slug": "media-collaboration-note",
+      "category": "MEDIA",
+      "date": "2025-07-26",
+      "title": "Media Collaboration Note: Records After the Event",
+      "excerpt": "A note on turning session summaries, interviews, clips, and articles into archive assets.",
+      "image": "/assets/images/archive-media.svg",
+      "body": ["The influence of an event depends on the records that remain after the venue closes.", "VAN Archive accumulates public records, interviews, and follow-up insights with media partners.", "This structure becomes a long-term searchable asset."]
+    },
+    {
+      "slug": "forum-operating-principles",
+      "category": "FORUM",
+      "date": "2025-06-14",
+      "title": "Forum Operating Principles: Smaller, Deeper Conversations",
+      "excerpt": "Operating principles and participant experience for focused forums after major conferences.",
+      "image": "/assets/images/archive-forum.svg",
+      "body": ["VAN Forum deepens questions found in larger events.", "A smaller format increases density and follow-up potential.", "Forum outcomes feed back into future conferences and archive content."]
+    },
+    {
+      "slug": "network-mapping-note",
+      "category": "INSIGHTS",
+      "date": "2025-05-01",
+      "title": "Network Mapping Note: How VAN Connects People",
+      "excerpt": "How experts, institutions, companies, and new generations become a cooperation-ready network.",
+      "image": "/assets/images/archive-insight.svg",
+      "body": ["A network is not a list; it is context for connection.", "VAN maps each participant's questions and resources to design cooperation potential.", "The same approach applies to invitations, sponsorship, forums, and media cooperation."]
+    },
+    {
+      "slug": "van-announcement-2026",
+      "category": "NEWS",
+      "date": "2025-03-20",
+      "title": "VAN Announcement: Preparing the 2026 Conference",
+      "excerpt": "Sample news introducing the preparation direction for VAN Conference 2026.",
+      "image": "/assets/images/archive-conference.svg",
+      "body": ["VAN is organizing its official site and archive around the 2026 flagship conference.", "Event information, applications, and partnership inquiries will be released through the site.", "Final announcement copy can be replaced in the data files once confirmed."]
     }
   ]
 }

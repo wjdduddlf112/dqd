@@ -1,11 +1,16 @@
 <section class="sub-hero">
   <span>CONTACT</span>
-  <h1>Contact VAN</h1>
-  <p>{{ t.contact.intro }}</p>
+  <h1>{{ "무엇을 VAN과 논의하고 싶으신가요?" if locale == "ko" else "What would you like to discuss?" }}</h1>
+  <p>{{ t["contact"].intro }}</p>
 </section>
 <section class="section ivory">
+  <div class="feature-grid contact-reasons">
+    {% for reason in t["contact"].reasons %}
+      <article><span>0{{ loop.index }}</span><p>{{ reason }}</p></article>
+    {% endfor %}
+  </div>
   <div class="contact-type-grid">
-    {% for item in t.contact.types %}
+    {% for item in t["contact"].types %}
       <button type="button" data-contact-type="{{ item }}">{{ item }}</button>
     {% endfor %}
   </div>
@@ -14,16 +19,24 @@
     <label>Name<input name="name" required></label>
     <label>Email<input type="email" name="email" required></label>
     <label>Phone (optional)<input name="phone"></label>
-    <label>Inquiry Type<select name="inquiryType" required>{% for item in t.contact.types %}<option>{{ item }}</option>{% endfor %}</select></label>
+    <label>Inquiry Type<select name="inquiryType" required>{% for item in t["contact"].types %}<option>{{ item }}</option>{% endfor %}</select></label>
     <label>Subject<input name="subject" required></label>
     <label>Message<textarea name="message" rows="6" required></textarea></label>
-    <label class="check-line"><input type="checkbox" name="agreement" required> <span>{{ t.contact.form.agreement }} <a href="{{ t.prefix }}/privacy/">({{ t.labels.privacy }})</a></span></label>
+    <label class="check-line"><input type="checkbox" name="agreement" required> <span>{{ t["contact"]["form"]["agreement"] }} <a href="{{ t.prefix }}/privacy/">({{ t.labels["privacy"] }})</a></span></label>
     <p class="form-status" data-form-status aria-live="polite"></p>
-    <button class="button button-dark" type="submit" disabled>{{ t.contact.form.submit }}</button>
+    <button class="button button-dark" type="submit">{{ t["contact"]["form"]["submit"] }}</button>
   </form>
+  <div class="success-state" data-contact-success hidden>
+    <h2>{{ t["contact"]["form"]["success"] }}</h2>
+  </div>
 </section>
 <section class="section contact-info">
   <h2>Official Contact</h2>
   <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  <p>Instagram · LinkedIn · YouTube placeholders are available in the footer.</p>
+  <div class="contact-info-grid">
+    {% for item in site.social %}
+      <a href="{{ item.url }}">{{ item.label }}</a>
+    {% endfor %}
+  </div>
+  <p>{{ "문의는 운영팀 검토 후 순차적으로 회신하는 placeholder 안내입니다." if locale == "ko" else "Inquiries are reviewed by the operations team and answered in sequence." }}</p>
 </section>

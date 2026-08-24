@@ -116,8 +116,20 @@
         <button class="button button-light" type="button" data-consent-accept>{{ t.consent.accept }}</button>
       </div>
     </div>
-    <script src="/assets/js/main.js" defer></script>
+    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+    <div class="modal-layer" data-modal hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+        <button class="close-button" type="button" data-modal-close aria-label="Close">×</button>
+        <div data-modal-content></div>
+      </div>
+    </div>
+    <script src="/assets/js/modal.js" defer></script>
+    <script src="/assets/js/navigation.js" defer></script>
+    <script src="/assets/js/conference.js" defer></script>
+    <script src="/assets/js/archive.js" defer></script>
     <script src="/assets/js/forms.js" defer></script>
+    <script src="/assets/js/application.js" defer></script>
+    <script src="/assets/js/contact.js" defer></script>
     <script src="/assets/js/consent.js" defer></script>
   </body>
 </html>

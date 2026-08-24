@@ -16,10 +16,42 @@
   </div>
 </section>
 <section class="section">
-  {{ card.sectionKicker("Representative Team", "팀", "실제 데이터 제공 전까지 자연스러운 card UI를 유지하는 placeholder입니다.") }}
+  {{ card.sectionKicker("Capabilities", "VAN이 만드는 장면" if locale == "ko" else "What VAN Builds", "컨퍼런스, 포럼, 네트워크, 협업을 운영 가능한 프로그램으로 연결합니다." if locale == "ko" else "VAN connects conferences, forums, networks, and collaboration into operating programs.") }}
+  <div class="feature-grid">
+    {% for item in t.home.capabilities %}
+      <article><span>0{{ loop.index }}</span><h2>{{ item.title }}</h2><p>{{ item.body }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section">
+  {{ card.sectionKicker("Representative Team", "팀" if locale == "ko" else "Team", "실제 데이터 제공 전까지 자연스러운 card UI를 유지하는 placeholder입니다." if locale == "ko" else "Placeholder team cards keep the layout ready until real information is provided.") }}
   <div class="person-grid">
     {% for person in t.about.team %}
       {{ card.personCard(person) }}
     {% endfor %}
   </div>
+</section>
+<section class="section ivory">
+  {{ card.sectionKicker("Our Activities", "지속 운영되는 활동" if locale == "ko" else "Continuing Activities", "VAN은 행사 전후의 흐름을 하나의 운영 체계로 관리합니다." if locale == "ko" else "VAN manages the flow before and after events as one operating system.") }}
+  <div class="timeline-grid">
+    <article><span>01</span><h3>Agenda Design</h3><p>{{ "주제, 연사, 파트너, 참가자 경험을 설계합니다." if locale == "ko" else "Designing themes, speakers, partners, and participant experience." }}</p></article>
+    <article><span>02</span><h3>Program Operation</h3><p>{{ "컨퍼런스와 포럼 현장 운영 구조를 만듭니다." if locale == "ko" else "Building operating structures for conferences and forums." }}</p></article>
+    <article><span>03</span><h3>Archive Publishing</h3><p>{{ "행사 이후 기록과 인사이트를 검색 가능한 자산으로 남깁니다." if locale == "ko" else "Publishing records and insights as searchable assets after events." }}</p></article>
+  </div>
+</section>
+<section class="section dark-band">
+  {{ card.sectionKicker("Our Network", "협력 가능한 네트워크" if locale == "ko" else "A Network Ready to Cooperate", "전문가, 기관, 기업, 미디어, 새로운 세대를 VAN의 의제 안에서 연결합니다." if locale == "ko" else "VAN connects experts, institutions, companies, media, and new generations around shared agendas.") }}
+  <div class="stat-grid">
+    <article><span>Experts</span><strong>Policy · Industry · Technology</strong></article>
+    <article><span>Institutions</span><strong>Public · Academic · Civic</strong></article>
+    <article><span>Partners</span><strong>Companies · Organizations</strong></article>
+    <article><span>Media</span><strong>Archive · Publication</strong></article>
+  </div>
+</section>
+<section class="cta-band">
+  <div>
+    <span>CONTACT CTA</span>
+    <h2>{{ "VAN과 함께 다음 공식 프로그램을 설계하세요" if locale == "ko" else "Design the next official program with VAN" }}</h2>
+  </div>
+  <a class="button button-light" href="{{ t.prefix }}/contact/?type=partnership">{{ t.labels.contactUs }}</a>
 </section>

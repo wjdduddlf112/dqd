@@ -51,6 +51,60 @@
         "미디어 파트너와의 협업, 주요 세션 요약, 인터뷰와 인사이트 콘텐츠는 향후 VAN의 중요한 접점이 됩니다.",
         "이 공간은 참여자와 파트너가 VAN의 활동을 지속적으로 확인하고 연결될 수 있는 공식 기록으로 운영됩니다."
       ]
+    },
+    {
+      "slug": "conference-design-note",
+      "category": "INSIGHTS",
+      "date": "2025-10-12",
+      "title": "Conference Design Note: 의제를 행사로 바꾸는 방식",
+      "excerpt": "VAN이 컨퍼런스 기획에서 주제, 사람, 공간, 후속 기록을 연결하는 방식을 정리합니다.",
+      "image": "/assets/images/archive-insight.svg",
+      "body": ["좋은 컨퍼런스는 일정표가 아니라 의제의 구조에서 시작됩니다.", "VAN은 주제의 긴장감, 참여자의 역할, 후속 협력 가능성을 함께 설계합니다.", "이 노트는 향후 공동 개최 파트너와 공유할 기획 기준의 초안입니다."]
+    },
+    {
+      "slug": "partner-roundtable-brief",
+      "category": "NEWS",
+      "date": "2025-09-03",
+      "title": "Partner Roundtable Brief: 협력 모델 점검",
+      "excerpt": "후원, 공동 개최, 초청, 미디어 협력의 운영 모델을 점검한 내부 브리프 형식의 기록입니다.",
+      "image": "/assets/images/archive-conference.svg",
+      "body": ["VAN은 파트너십을 단순한 로고 노출이 아니라 공동 의제 설계로 봅니다.", "라운드테이블에서는 협력 목적별 운영 방식과 후속 관리 구조를 검토했습니다.", "향후 파트너 페이지와 문의 flow에 이 모델을 반영합니다."]
+    },
+    {
+      "slug": "media-collaboration-note",
+      "category": "MEDIA",
+      "date": "2025-07-26",
+      "title": "Media Collaboration Note: 행사 이후의 기록",
+      "excerpt": "세션 요약, 인터뷰, 영상 클립, editorial article을 어떻게 아카이브화할지 정리합니다.",
+      "image": "/assets/images/archive-media.svg",
+      "body": ["행사의 영향력은 현장 이후 어떤 기록으로 남는지에 따라 달라집니다.", "VAN Archive는 미디어 파트너와 함께 공개 기록, 인터뷰, 후속 인사이트를 축적합니다.", "이 구조는 검색 가능한 장기 자산이 됩니다."]
+    },
+    {
+      "slug": "forum-operating-principles",
+      "category": "FORUM",
+      "date": "2025-06-14",
+      "title": "Forum Operating Principles: 작지만 깊은 대화",
+      "excerpt": "대형 컨퍼런스 이후 이어지는 소규모 포럼의 운영 원칙과 참가자 경험을 설명합니다.",
+      "image": "/assets/images/archive-forum.svg",
+      "body": ["VAN Forum은 대형 행사에서 발견한 질문을 더 깊게 다루는 구조입니다.", "참가자 수를 줄이는 대신 대화의 밀도와 후속 가능성을 높입니다.", "포럼 결과는 다음 컨퍼런스와 아카이브 콘텐츠로 다시 연결됩니다."]
+    },
+    {
+      "slug": "network-mapping-note",
+      "category": "INSIGHTS",
+      "date": "2025-05-01",
+      "title": "Network Mapping Note: VAN 네트워크의 연결 방식",
+      "excerpt": "전문가, 기관, 기업, 새로운 세대가 어떻게 협력 가능한 네트워크로 연결되는지 설명합니다.",
+      "image": "/assets/images/archive-insight.svg",
+      "body": ["네트워크는 명단이 아니라 연결의 맥락입니다.", "VAN은 각 참여자가 어떤 질문과 자원을 갖고 있는지 파악해 협력 가능성을 설계합니다.", "이 방식은 초청, 후원, 포럼, 미디어 협력에 공통적으로 적용됩니다."]
+    },
+    {
+      "slug": "van-announcement-2026",
+      "category": "NEWS",
+      "date": "2025-03-20",
+      "title": "VAN Announcement: 2026 컨퍼런스 준비 착수",
+      "excerpt": "VAN Conference 2026 준비 방향과 향후 공개될 정보 범위를 안내하는 sample news입니다.",
+      "image": "/assets/images/archive-conference.svg",
+      "body": ["VAN은 2026년 대표 컨퍼런스를 중심으로 공식 사이트와 아카이브를 정비합니다.", "행사 정보, 신청, 파트너십 문의는 사이트를 통해 순차적으로 공개됩니다.", "실제 공지 내용은 운영팀 확정 후 데이터 파일에서 교체할 수 있습니다."]
     }
   ]
 }

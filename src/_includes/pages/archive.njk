@@ -4,6 +4,12 @@
   <p>{{ t.archive.intro }}</p>
 </section>
 <section class="section ivory">
+  <div class="archive-tools">
+    <label>
+      <span>{{ "아카이브 검색" if locale == "ko" else "Search Archive" }}</span>
+      <input type="search" data-archive-search placeholder="{{ '제목 또는 요약 검색' if locale == 'ko' else 'Search title or excerpt' }}">
+    </label>
+  </div>
   <div class="filter-bar" aria-label="Archive filters">
     {% for filter in t.archive.filters %}
       <button type="button" data-archive-filter="{{ filter }}" class="{{ 'is-active' if loop.first else '' }}">{{ filter }}</button>
@@ -11,7 +17,7 @@
   </div>
   <div class="archive-grid">
     {% for item in archivePages | where("locale", locale) %}
-      <article class="archive-card" data-archive-category="{{ item.category }}">
+      <article class="archive-card" data-archive-category="{{ item.category }}" data-archive-title="{{ item.title }}" data-archive-excerpt="{{ item.excerpt }}">
         <img src="{{ item.image }}" width="520" height="280" loading="lazy" alt="{{ item.title }} image placeholder">
         <span>{{ item.category }} · {{ item.date }}</span>
         <h2>{{ item.title }}</h2>

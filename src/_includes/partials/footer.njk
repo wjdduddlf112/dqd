@@ -8,7 +8,7 @@
       {% for item in t.nav %}
         <a href="{{ item.href }}">{{ item.label }}</a>
       {% endfor %}
-      <a href="{{ t.prefix }}/privacy/">{{ t.labels.privacy }}</a>
+      <a href="{{ t.prefix }}/privacy/">{{ t.labels["privacy"] }}</a>
     </div>
     <div class="footer-social">
       {% for item in site.social %}

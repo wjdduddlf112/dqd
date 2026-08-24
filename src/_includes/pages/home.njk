@@ -10,7 +10,7 @@
     </div>
     <div class="hero-actions">
       <a class="button button-light" href="{{ t.prefix }}/conference/2026/">{{ t.labels.explore }}</a>
-      <a class="button button-outline" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+      <a class="button button-outline" href="{{ t.prefix }}/application/">{{ t.labels["apply"] }}</a>
     </div>
   </div>
 </section>
@@ -22,18 +22,39 @@
       <article><span>{{ item.label }}</span><strong>{{ item.value }}</strong></article>
     {% endfor %}
   </div>
+  <div class="narrative-grid compact-copy">
+    {% for paragraph in t.conference.narrative | limit(2) %}
+      <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
 </section>
 
-<section class="section ivory">
-  {{ card.sectionKicker("Program Preview", "하루 안에 만나는 질문과 실행", "기조연설, 패널, 라운드테이블, 네트워킹으로 이어지는 프로그램 preview입니다.") }}
+<section class="section ivory" id="program-preview">
+  {{ card.sectionKicker("Program Preview", "하루 안에 만나는 질문과 실행" if locale == "ko" else "Questions and Action in One Day", "기조연설, 패널, 라운드테이블, 네트워킹으로 이어지는 프로그램 preview입니다." if locale == "ko" else "A preview of keynote, panel, roundtable, and networking sessions.") }}
   <div class="program-list preview">
-    {% for item in t.conference.program | limit(3) %}
-      <article>
+    {% for item in t.conference.program | limit(4) %}
+      <article class="program-item">
         <time>{{ item.time }}</time>
         <div>
           <span>{{ item.track }}</span>
           <h3>{{ item.title }}</h3>
+          <strong>{{ item.subtitle }}</strong>
           <p>{{ item.description }}</p>
+          <p class="program-people">{{ item.people }}</p>
+          <button class="text-button" type="button" data-program-toggle aria-expanded="false" aria-controls="home-program-{{ loop.index }}">VIEW DETAILS</button>
+          <div class="program-detail" id="home-program-{{ loop.index }}" hidden>
+            <dl>
+              <dt>Format</dt><dd>{{ item.format }}</dd>
+              <dt>Running Time</dt><dd>{{ item.duration }}</dd>
+              <dt>Speakers</dt><dd>{{ item.people }}</dd>
+            </dl>
+            <h4>Main Questions</h4>
+            <ul>
+              {% for question in item.questions %}
+                <li>{{ question }}</li>
+              {% endfor %}
+            </ul>
+          </div>
         </div>
       </article>
     {% endfor %}
@@ -41,17 +62,26 @@
   <a class="text-link" href="{{ t.prefix }}/conference/2026/">{{ t.labels.viewConference }}</a>
 </section>
 
-<section class="section">
-  {{ card.sectionKicker("Featured Speakers", "분야를 가로지르는 관점", "연사 정보는 데이터 파일에서 교체할 수 있도록 구성했습니다.") }}
-  <div class="person-grid">
-    {% for person in t.conference.speakers %}
-      {{ card.personCard(person) }}
-    {% endfor %}
+<section class="section" data-tab-group>
+  {{ card.sectionKicker("Featured Speakers", "분야를 가로지르는 관점" if locale == "ko" else "Perspectives Across Fields", "연사 정보는 데이터 파일에서 교체할 수 있도록 구성했습니다." if locale == "ko" else "Speaker information is structured for simple replacement in data files.") }}
+  <div class="tab-bar">
+    <button class="is-active" type="button" data-tab-target="speakers">SPEAKERS</button>
+    <button type="button" data-tab-target="vvip">VVIP</button>
+    <button type="button" data-tab-target="alumni">ALUMNI</button>
+  </div>
+  <div data-tab-panel="speakers" class="person-grid">
+    {% for person in t.conference.speakers | limit(4) %}{{ card.personCard(person) }}{% endfor %}
+  </div>
+  <div data-tab-panel="vvip" class="person-grid small" hidden>
+    {% for person in t.conference.guests %}{{ card.personCard(person) }}{% endfor %}
+  </div>
+  <div data-tab-panel="alumni" class="person-grid small" hidden>
+    {% for person in t.conference.alumni %}{{ card.personCard(person) }}{% endfor %}
   </div>
 </section>
 
 <section class="section compact dark-band">
-  {{ card.sectionKicker("VVIP / Guests Preview", "초청 게스트 네트워크", "기업, 기관, 미디어, 커뮤니티가 함께 만나는 초청 세션입니다.") }}
+  {{ card.sectionKicker("VVIP / Guests Preview", "초청 게스트 네트워크" if locale == "ko" else "Invited Guest Network", "기업, 기관, 미디어, 커뮤니티가 함께 만나는 초청 세션입니다." if locale == "ko" else "Invited sessions where companies, institutions, media, and communities meet.") }}
   <div class="person-grid small">
     {% for person in t.conference.guests %}
       {{ card.personCard(person) }}
@@ -59,7 +89,7 @@
   </div>
 </section>
 
-<section class="section venue-band">
+<section class="section venue-band" id="venue-preview">
   {{ card.sectionKicker("Venue", t.conference.venue, t.conference.venueDetail) }}
   <div class="venue-panel">
     <img src="/assets/images/venue-placeholder.svg" width="960" height="420" loading="lazy" alt="{{ t.conference.venue }} venue placeholder">
@@ -67,37 +97,60 @@
       <span>{{ t.conference.date }}</span>
       <h3>Snowflake Square Hall</h3>
       <p>{{ t.conference.venueDetail }}</p>
+      <dl class="venue-meta">
+        <dt>City</dt><dd>Seoul</dd>
+        <dt>Transportation</dt><dd>{{ "지하철 및 버스 접근 안내는 실제 확정 후 교체됩니다." if locale == "ko" else "Subway and bus guidance will be replaced after confirmation." }}</dd>
+      </dl>
+      <a class="button button-dark" href="https://map.naver.com/" target="_blank" rel="noopener">MAP</a>
     </div>
   </div>
 </section>
 
-<section class="section ivory">
-  {{ card.sectionKicker("2026 Sponsors / Partners", "공식 협력 네트워크", "VAN Conference 2026을 함께 만드는 후원사와 파트너입니다.") }}
-  <div class="logo-grid">
-    {% for item in t.conference.sponsors %}
-      {{ card.logoCard(item) }}
-    {% endfor %}
-    {% for item in t.conference.partners %}
-      {{ card.logoCard(item) }}
-    {% endfor %}
+<section class="section ivory" data-tab-group>
+  {{ card.sectionKicker("2026 Sponsors / Partners", "공식 협력 네트워크" if locale == "ko" else "Official Cooperation Network", "VAN Conference 2026을 함께 만드는 후원사와 파트너입니다." if locale == "ko" else "Sponsors and partners building VAN Conference 2026 together.") }}
+  <div class="tab-bar">
+    <button class="is-active" type="button" data-tab-target="sponsors">SPONSORS</button>
+    <button type="button" data-tab-target="partners">PARTNERS</button>
+    <button type="button" data-tab-target="supporting">SUPPORTING</button>
+    <button type="button" data-tab-target="media">MEDIA</button>
+  </div>
+  <div class="logo-grid" data-tab-panel="sponsors">{% for item in t.conference.sponsors %}{{ card.logoCard(item) }}{% endfor %}</div>
+  <div class="logo-grid" data-tab-panel="partners" hidden>{% for item in t.conference.partners %}{{ card.logoCard(item) }}{% endfor %}</div>
+  <div class="logo-grid" data-tab-panel="supporting" hidden>{% for item in t.conference.supporting %}{{ card.logoCard(item) }}{% endfor %}</div>
+  <div class="logo-grid" data-tab-panel="media" hidden>{% for item in t.conference.media %}{{ card.logoCard(item) }}{% endfor %}</div>
+</section>
+
+<section class="cta-band conference-apply">
+  <div>
+    <span>BE PART OF</span>
+    <h2>VAN Conference 2026</h2>
+  </div>
+  <div class="cta-actions">
+    <a class="button button-light" href="{{ t.prefix }}/application/?type=individual">Individual</a>
+    <a class="button button-outline" href="{{ t.prefix }}/application/?type=group">Group</a>
   </div>
 </section>
 
 <section class="cta-band">
   <div>
     <span>Application CTA</span>
-    <h2>VAN Conference 2026에 참여하세요</h2>
+    <h2>{{ "VAN Conference 2026에 참여하세요" if locale == "ko" else "Join VAN Conference 2026" }}</h2>
   </div>
-  <a class="button button-light" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+  <a class="button button-light" href="{{ t.prefix }}/application/">{{ t.labels["apply"] }}</a>
 </section>
 
 <section class="section">
-  {{ card.sectionKicker("ABOUT VAN", "지속적으로 열리는 컨퍼런스와 포럼", t.home.aboutPreview) }}
+  {{ card.sectionKicker("ABOUT VAN", "지속적으로 열리는 컨퍼런스와 포럼" if locale == "ko" else "Conferences and Forums Built to Continue", t.home.aboutPreview) }}
+  <div class="feature-grid">
+    {% for item in t.home.capabilities %}
+      <article><span>0{{ loop.index }}</span><h2>{{ item.title }}</h2><p>{{ item.body }}</p></article>
+    {% endfor %}
+  </div>
   <a class="text-link" href="{{ t.prefix }}/about/">ABOUT VAN</a>
 </section>
 
 <section class="section ivory">
-  {{ card.sectionKicker("Previous Conferences & Forums", "VAN이 쌓아가는 공식 기록", "향후 행사가 늘어나면 Archive 데이터만 추가해 목록과 상세 페이지가 생성됩니다.") }}
+  {{ card.sectionKicker("Previous Conferences & Forums", "VAN이 쌓아가는 공식 기록" if locale == "ko" else "Official Records VAN Builds Over Time", "향후 행사가 늘어나면 Archive 데이터만 추가해 목록과 상세 페이지가 생성됩니다." if locale == "ko" else "As future events are added, archive lists and detail pages are generated from the data files.") }}
   <div class="timeline-grid">
     {% for item in t.home.previous %}
       <article><span>{{ item.type }}</span><h3>{{ item.title }}</h3><p>{{ item.year }}</p></article>
@@ -107,13 +160,35 @@
 
 <section class="section split">
   <div>
-    {{ card.sectionKicker("Partner / Cooperation CTA", "VAN과 함께 다음 의제를 설계하세요", "공동 컨퍼런스, 공동 포럼, Sponsorship, 초청, 미디어 협력 문의를 받을 준비가 되어 있습니다.") }}
+    {{ card.sectionKicker("Partner / Cooperation CTA", "VAN과 함께 다음 의제를 설계하세요" if locale == "ko" else "Design the Next Agenda with VAN", "공동 컨퍼런스, 공동 포럼, Sponsorship, 초청, 미디어 협력 문의를 받을 준비가 되어 있습니다." if locale == "ko" else "VAN is ready for co-hosted conferences, forums, sponsorship, invitations, and media cooperation inquiries.") }}
   </div>
   <a class="button button-dark" href="{{ t.prefix }}/contact/">{{ t.labels.workWithVan }}</a>
 </section>
 
+<section class="section ivory">
+  {{ card.sectionKicker("Cooperation Models", "협력은 노출보다 깊게 설계됩니다" if locale == "ko" else "Cooperation Goes Deeper Than Visibility", t.partnersPage.intro) }}
+  <div class="feature-grid">
+    {% for item in t.partnersPage.models %}
+      <article>
+        <span>0{{ loop.index }}</span>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.body }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("Work With VAN", "협력 문의 유형" if locale == "ko" else "Cooperation Paths", "VAN과 함께 만들 수 있는 대표 협력 방식입니다." if locale == "ko" else "Representative ways to work with VAN.") }}
+  <div class="feature-grid">
+    {% for item in t.home.workItems %}
+      <a class="work-card" href="{{ item.href }}"><span>0{{ loop.index }}</span><h2>{{ item.title }}</h2><p>{{ item.body }}</p></a>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="section dark-band">
-  {{ card.sectionKicker("VAN Partners", "장기 협력의 기반", "Sponsors, Partners, Supporting Organizations, Media Partners를 한 곳에서 소개합니다.") }}
+  {{ card.sectionKicker("VAN Partners", "장기 협력의 기반" if locale == "ko" else "A Foundation for Long-Term Cooperation", "Sponsors, Partners, Supporting Organizations, Media Partners를 한 곳에서 소개합니다." if locale == "ko" else "Sponsors, partners, supporting organizations, and media partners are presented in one place.") }}
   <div class="logo-grid">
     {% for item in t.partnersPage.categories[0].items | limit(3) %}
       {{ card.logoCard({ name: item, tier: "Network Partner" }) }}
@@ -122,9 +197,9 @@
 </section>
 
 <section class="section ivory">
-  {{ card.sectionKicker("Latest Archive", "최근 발행된 VAN 기록", t.archive.intro) }}
+  {{ card.sectionKicker("Latest Archive", "최근 발행된 VAN 기록" if locale == "ko" else "Latest VAN Records", t.archive.intro) }}
   <div class="archive-grid">
-    {% for item in archivePages | where("locale", locale) | limit(3) %}
+    {% for item in archivePages | where("locale", locale) | limit(6) %}
       <article class="archive-card">
         <img src="{{ item.image }}" width="520" height="280" loading="lazy" alt="{{ item.title }} image placeholder">
         <span>{{ item.category }}</span>
@@ -141,10 +216,14 @@
     <span>Join VAN</span>
     <h2>{{ t.home.join }}</h2>
   </div>
-  <a class="button button-dark" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+  <div class="cta-actions">
+    <a class="button button-dark" href="{{ t.prefix }}/application/?type=individual">Individual Application</a>
+    <a class="button button-dark" href="{{ t.prefix }}/application/?type=group">Group Application</a>
+    <a class="button button-dark" href="{{ t.prefix }}/application/?type=recruiting">VAN Recruiting</a>
+  </div>
 </section>
 
 <section class="section contact-preview">
-  {{ card.sectionKicker("Contact Us", "협력과 초청을 제안하세요", t.contact.intro) }}
+  {{ card.sectionKicker("Contact Us", "협력과 초청을 제안하세요" if locale == "ko" else "Propose Cooperation and Invitations", t["contact"].intro) }}
   <a class="button button-dark" href="{{ t.prefix }}/contact/">{{ t.labels.contactUs }}</a>
 </section>

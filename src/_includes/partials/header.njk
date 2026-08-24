@@ -3,7 +3,7 @@
 {% else %}
   {% set langHref = koPath %}
 {% endif %}
-<header class="site-header">
+<header class="site-header" data-site-header>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <nav class="nav-shell" aria-label="Primary navigation">
     <a class="brand" href="{{ t.homePath }}" aria-label="VAN home">
@@ -17,9 +17,26 @@
       <span class="sr-only">Menu</span>
     </button>
     <div class="nav-menu" id="primary-menu">
-      {% for item in t.nav %}
-        <a href="{{ item.href }}">{{ item.label }}</a>
-      {% endfor %}
+      <div class="nav-item has-dropdown">
+        <a href="{{ t.prefix }}/conference/2026/" data-nav-link>CONFERENCE</a>
+        <div class="nav-dropdown" aria-label="Conference menu">
+          <a href="{{ t.prefix }}/conference/2026/">VAN Conference 2026</a>
+          <a href="{{ t.prefix }}/archive/?category=CONFERENCE">All Conferences</a>
+          <a href="{{ t.prefix }}/archive/">Archive</a>
+        </div>
+      </div>
+      <a href="{{ t.prefix }}/about/" data-nav-link>ABOUT</a>
+      <div class="nav-item has-dropdown">
+        <a href="{{ t.prefix }}/application/" data-nav-link>APPLICATION</a>
+        <div class="nav-dropdown" aria-label="Application menu">
+          <a href="{{ t.prefix }}/application/?type=individual">Individual</a>
+          <a href="{{ t.prefix }}/application/?type=group">Group</a>
+          <a href="{{ t.prefix }}/application/?type=recruiting">VAN Recruiting</a>
+        </div>
+      </div>
+      <a href="{{ t.prefix }}/partners/" data-nav-link>PARTNERS</a>
+      <a href="{{ t.prefix }}/archive/" data-nav-link>ARCHIVE</a>
+      <a href="{{ t.prefix }}/contact/" data-nav-link>CONTACT</a>
       <a class="lang-switch" href="{{ langHref }}">{{ t.localeLabel }} / {{ t.otherLocaleLabel }}</a>
     </div>
   </nav>
