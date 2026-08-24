@@ -1,26 +1,62 @@
 {% import "partials/cards.njk" as card %}
-<section class="hero conference-hero">
-  <div class="hero-inner">
-    <p class="hero-eyebrow">{{ t.conference.eyebrow }}</p>
-    <h1>{{ t.conference.title }}</h1>
-    <p class="hero-subtitle">{{ t.conference.subtitle }}</p>
-    <div class="hero-meta">
-      <span>{{ t.conference.date }}</span>
-      <span>{{ t.conference.venue }}</span>
+<section class="hero conference-hero campaign-hero">
+  <div class="campaign-hero-grid">
+    <div class="campaign-copy">
+      <p class="hero-eyebrow">{{ t.conference.eyebrow }}</p>
+      <h1>{{ t.conference.title }}</h1>
+      <p class="hero-subtitle">{{ t.conference.subtitle }}</p>
+      <p class="campaign-lead">{{ t.conference.summary }}</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="{{ t.prefix }}/conference/2026/">{{ t.labels.explore }}</a>
+        <a class="button button-outline" href="{{ t.prefix }}/application/?type=individual">{{ t.labels["apply"] }}</a>
+      </div>
     </div>
-    <div class="hero-actions">
-      <a class="button button-light" href="{{ t.prefix }}/conference/2026/">{{ t.labels.explore }}</a>
-      <a class="button button-outline" href="{{ t.prefix }}/application/">{{ t.labels["apply"] }}</a>
-    </div>
+    <aside class="campaign-ticket" aria-label="VAN Conference 2026 ticket information">
+      <span>OFFICIAL EVENT</span>
+      <strong>09.12</strong>
+      <p>SATURDAY<br>{{ t.conference.venue }}</p>
+      <dl>
+        <dt>THEME</dt><dd>{{ t.conference.title }}</dd>
+        <dt>FORMAT</dt><dd>Keynote · Panel · Forum</dd>
+        <dt>NETWORK</dt><dd>Speakers · Guests · Partners</dd>
+      </dl>
+      <a href="{{ t.prefix }}/application/?type=group">GROUP APPLICATION</a>
+    </aside>
+  </div>
+  <div class="campaign-marquee" aria-hidden="true">
+    <span>THE ARENA OF INNOVATION</span>
+    <span>VAN CONFERENCE 2026</span>
+    <span>QUESTIONING INNOVATION</span>
+    <span>SEOUL · SOOKMYUNG</span>
   </div>
 </section>
 
-<section class="section dark-band">
-  {{ card.sectionKicker("Conference Overview", "VAN Conference 2026", t.conference.summary) }}
-  <div class="stat-grid">
-    {% for item in t.conference.overview %}
-      <article><span>{{ item.label }}</span><strong>{{ item.value }}</strong></article>
-    {% endfor %}
+<section class="campaign-strip">
+  <div>
+    <span>DATE</span>
+    <strong>2026.09.12 SAT</strong>
+  </div>
+  <div>
+    <span>VENUE</span>
+    <strong>{{ t.conference.venue }}</strong>
+  </div>
+  <div>
+    <span>SESSIONS</span>
+    <strong>{{ t.conference.program | length }} PROGRAMS</strong>
+  </div>
+  <div>
+    <span>APPLY</span>
+    <strong>INDIVIDUAL · GROUP</strong>
+  </div>
+</section>
+
+<section class="section dark-band campaign-overview">
+  {{ card.sectionKicker("Conference Overview", "단순한 행사가 아닙니다" if locale == "ko" else "This is not another conference.", t.conference.summary) }}
+  <div class="campaign-metrics">
+    <article><span>DATE</span><strong>09.12</strong><p>Saturday, Seoul</p></article>
+    <article><span>THEME</span><strong>ARENA</strong><p>{{ t.conference.subtitle }}</p></article>
+    <article><span>PEOPLE</span><strong>{{ t.conference.speakers | length + t.conference.guests | length }}</strong><p>Speakers & invited guests</p></article>
+    <article><span>FLOW</span><strong>{{ t.conference.program | length }}</strong><p>Sessions, forum, networking</p></article>
   </div>
   <div class="narrative-grid compact-copy">
     {% for paragraph in t.conference.narrative | limit(2) %}
@@ -129,14 +165,6 @@
     <a class="button button-light" href="{{ t.prefix }}/application/?type=individual">Individual</a>
     <a class="button button-outline" href="{{ t.prefix }}/application/?type=group">Group</a>
   </div>
-</section>
-
-<section class="cta-band">
-  <div>
-    <span>Application CTA</span>
-    <h2>{{ "VAN Conference 2026에 참여하세요" if locale == "ko" else "Join VAN Conference 2026" }}</h2>
-  </div>
-  <a class="button button-light" href="{{ t.prefix }}/application/">{{ t.labels["apply"] }}</a>
 </section>
 
 <section class="section">
