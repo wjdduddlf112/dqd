@@ -1,10 +1,6 @@
-const fs = require("node:fs");
-const path = require("node:path");
-
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
-  eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
 
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value));
   eleventyConfig.addFilter("where", (items, key, value) => {
@@ -20,9 +16,18 @@ module.exports = function (eleventyConfig) {
       .replace(/(^-|-$)/g, "");
   });
 
-  eleventyConfig.on("eleventy.after", () => {
-    const outputDir = path.join(__dirname, "_site");
-    fs.writeFileSync(path.join(outputDir, "CNAME"), "www.vanconf.com\n");
+  // GitHub Pages project sites are served under /dqd/ rather than the domain root.
+  // Prefix root-relative HTML asset/navigation URLs at build time while leaving
+  // absolute URLs (https://...) and protocol-relative URLs (//...) untouched.
+  eleventyConfig.addTransform("github-pages-dqd-prefix", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) {
+      return content;
+    }
+
+    return content.replace(
+      /\b(href|src|action)=("|')\/(?!\/|dqd\/)/g,
+      "$1=$2/dqd/"
+    );
   });
 
   return {
