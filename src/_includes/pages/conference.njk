@@ -1,0 +1,103 @@
+{% import "partials/cards.njk" as card %}
+<section class="sub-hero dark">
+  <span>{{ t.conference.eyebrow }}</span>
+  <h1>{{ t.conference.title }}</h1>
+  <p>{{ t.conference.summary }}</p>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("Overview", "VAN Conference 2026", "2026년 VAN의 핵심 행사를 위한 공식 상세 페이지입니다.") }}
+  <div class="stat-grid">
+    {% for item in t.conference.overview %}
+      <article><span>{{ item.label }}</span><strong>{{ item.value }}</strong></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("Theme", t.conference.subtitle, "대격변의 시대에 혁신을 다시 묻는 세 가지 관점입니다.") }}
+  <div class="theme-grid">
+    {% for item in t.conference.theme %}
+      <article><span>0{{ loop.index }}</span><p>{{ item }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("Program", "프로그램", "sample content는 src/_data의 program 배열에서 쉽게 수정할 수 있습니다.") }}
+  <div class="program-list">
+    {% for item in t.conference.program %}
+      <article>
+        <time>{{ item.time }}</time>
+        <div>
+          <span>{{ item.track }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section dark-band">
+  {{ card.sectionKicker("Speakers", "연사", "Portrait placeholder, name, organization, position이 실제 텍스트로 분리되어 있습니다.") }}
+  <div class="person-grid">
+    {% for person in t.conference.speakers %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("VVIP / Guests", "초청 게스트", "VAN 네트워크와 파트너 기관의 주요 초청자를 소개합니다.") }}
+  <div class="person-grid small">
+    {% for person in t.conference.guests %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("Alumni", "VAN Alumni", "이전 행사와 포럼에 참여한 VAN 네트워크 구성원을 소개합니다.") }}
+  <div class="person-grid small">
+    {% for person in t.conference.alumni %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section venue-band">
+  {{ card.sectionKicker("Venue", t.conference.venue, t.conference.venueDetail) }}
+  <div class="venue-panel">
+    <img src="/assets/images/venue-placeholder.svg" width="960" height="420" loading="lazy" alt="{{ t.conference.venue }} venue placeholder">
+    <div>
+      <span>{{ t.conference.date }}</span>
+      <h3>{{ t.conference.venue }}</h3>
+      <p>{{ t.conference.venueDetail }}</p>
+    </div>
+  </div>
+</section>
+
+{% for group in [
+  { title: "Sponsors", items: t.conference.sponsors },
+  { title: "Partners", items: t.conference.partners },
+  { title: "Supporting Organizations", items: t.conference.supporting },
+  { title: "Media Partners", items: t.conference.media }
+] %}
+<section class="section {{ 'ivory' if loop.index % 2 == 0 else '' }}">
+  {{ card.sectionKicker(group.title, group.title, "공식 협력 항목은 데이터 파일에서 이름과 등급을 교체할 수 있습니다.") }}
+  <div class="logo-grid">
+    {% for item in group.items %}
+      {{ card.logoCard(item) }}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="cta-band">
+  <div>
+    <span>Application</span>
+    <h2>참가 신청과 단체 문의를 시작하세요</h2>
+  </div>
+  <a class="button button-light" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+</section>

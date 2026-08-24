@@ -1,0 +1,28 @@
+<article class="archive-detail">
+  <nav class="breadcrumb"><a href="{{ t.prefix }}/archive/">{{ t.labels.backArchive }}</a></nav>
+  <header>
+    <span>{{ post.category }}</span>
+    <h1>{{ post.title }}</h1>
+    <time>{{ post.date }}</time>
+  </header>
+  <img src="{{ post.image }}" width="1040" height="480" loading="lazy" alt="{{ post.title }} image placeholder">
+  <div class="article-body">
+    {% for paragraph in post.body %}
+      <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+  <section>
+    <h2>{{ t.labels.related }}</h2>
+    <div class="archive-grid compact">
+      {% for item in archivePages | where("locale", locale) | limit(3) %}
+        {% if item.slug != post.slug %}
+          <article class="archive-card">
+            <span>{{ item.category }}</span>
+            <h3>{{ item.title }}</h3>
+            <a href="{{ item.permalink }}">{{ t.labels.readMore }}</a>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+</article>

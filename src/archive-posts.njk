@@ -1,0 +1,12 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: archivePages
+  size: 1
+  alias: post
+permalink: "{{ post.permalink }}"
+eleventyComputed:
+  locale: "{{ post.locale }}"
+  pageKey: archive
+---
+{% include "pages/archive-detail.njk" %}

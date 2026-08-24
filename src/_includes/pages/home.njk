@@ -1,0 +1,150 @@
+{% import "partials/cards.njk" as card %}
+<section class="hero conference-hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">{{ t.conference.eyebrow }}</p>
+    <h1>{{ t.conference.title }}</h1>
+    <p class="hero-subtitle">{{ t.conference.subtitle }}</p>
+    <div class="hero-meta">
+      <span>{{ t.conference.date }}</span>
+      <span>{{ t.conference.venue }}</span>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-light" href="{{ t.prefix }}/conference/2026/">{{ t.labels.explore }}</a>
+      <a class="button button-outline" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-band">
+  {{ card.sectionKicker("Conference Overview", "VAN Conference 2026", t.conference.summary) }}
+  <div class="stat-grid">
+    {% for item in t.conference.overview %}
+      <article><span>{{ item.label }}</span><strong>{{ item.value }}</strong></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("Program Preview", "하루 안에 만나는 질문과 실행", "기조연설, 패널, 라운드테이블, 네트워킹으로 이어지는 프로그램 preview입니다.") }}
+  <div class="program-list preview">
+    {% for item in t.conference.program | limit(3) %}
+      <article>
+        <time>{{ item.time }}</time>
+        <div>
+          <span>{{ item.track }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  <a class="text-link" href="{{ t.prefix }}/conference/2026/">{{ t.labels.viewConference }}</a>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("Featured Speakers", "분야를 가로지르는 관점", "연사 정보는 데이터 파일에서 교체할 수 있도록 구성했습니다.") }}
+  <div class="person-grid">
+    {% for person in t.conference.speakers %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section compact dark-band">
+  {{ card.sectionKicker("VVIP / Guests Preview", "초청 게스트 네트워크", "기업, 기관, 미디어, 커뮤니티가 함께 만나는 초청 세션입니다.") }}
+  <div class="person-grid small">
+    {% for person in t.conference.guests %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section venue-band">
+  {{ card.sectionKicker("Venue", t.conference.venue, t.conference.venueDetail) }}
+  <div class="venue-panel">
+    <img src="/assets/images/venue-placeholder.svg" width="960" height="420" loading="lazy" alt="{{ t.conference.venue }} venue placeholder">
+    <div>
+      <span>{{ t.conference.date }}</span>
+      <h3>Snowflake Square Hall</h3>
+      <p>{{ t.conference.venueDetail }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("2026 Sponsors / Partners", "공식 협력 네트워크", "VAN Conference 2026을 함께 만드는 후원사와 파트너입니다.") }}
+  <div class="logo-grid">
+    {% for item in t.conference.sponsors %}
+      {{ card.logoCard(item) }}
+    {% endfor %}
+    {% for item in t.conference.partners %}
+      {{ card.logoCard(item) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="cta-band">
+  <div>
+    <span>Application CTA</span>
+    <h2>VAN Conference 2026에 참여하세요</h2>
+  </div>
+  <a class="button button-light" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+</section>
+
+<section class="section">
+  {{ card.sectionKicker("ABOUT VAN", "지속적으로 열리는 컨퍼런스와 포럼", t.home.aboutPreview) }}
+  <a class="text-link" href="{{ t.prefix }}/about/">ABOUT VAN</a>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("Previous Conferences & Forums", "VAN이 쌓아가는 공식 기록", "향후 행사가 늘어나면 Archive 데이터만 추가해 목록과 상세 페이지가 생성됩니다.") }}
+  <div class="timeline-grid">
+    {% for item in t.home.previous %}
+      <article><span>{{ item.type }}</span><h3>{{ item.title }}</h3><p>{{ item.year }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    {{ card.sectionKicker("Partner / Cooperation CTA", "VAN과 함께 다음 의제를 설계하세요", "공동 컨퍼런스, 공동 포럼, Sponsorship, 초청, 미디어 협력 문의를 받을 준비가 되어 있습니다.") }}
+  </div>
+  <a class="button button-dark" href="{{ t.prefix }}/contact/">{{ t.labels.workWithVan }}</a>
+</section>
+
+<section class="section dark-band">
+  {{ card.sectionKicker("VAN Partners", "장기 협력의 기반", "Sponsors, Partners, Supporting Organizations, Media Partners를 한 곳에서 소개합니다.") }}
+  <div class="logo-grid">
+    {% for item in t.partnersPage.categories[0].items | limit(3) %}
+      {{ card.logoCard({ name: item, tier: "Network Partner" }) }}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section ivory">
+  {{ card.sectionKicker("Latest Archive", "최근 발행된 VAN 기록", t.archive.intro) }}
+  <div class="archive-grid">
+    {% for item in archivePages | where("locale", locale) | limit(3) %}
+      <article class="archive-card">
+        <img src="{{ item.image }}" width="520" height="280" loading="lazy" alt="{{ item.title }} image placeholder">
+        <span>{{ item.category }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.excerpt }}</p>
+        <a href="{{ item.permalink }}">{{ t.labels.readMore }}</a>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="cta-band light">
+  <div>
+    <span>Join VAN</span>
+    <h2>{{ t.home.join }}</h2>
+  </div>
+  <a class="button button-dark" href="{{ t.prefix }}/application/">{{ t.labels.apply }}</a>
+</section>
+
+<section class="section contact-preview">
+  {{ card.sectionKicker("Contact Us", "협력과 초청을 제안하세요", t.contact.intro) }}
+  <a class="button button-dark" href="{{ t.prefix }}/contact/">{{ t.labels.contactUs }}</a>
+</section>

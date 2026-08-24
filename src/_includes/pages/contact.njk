@@ -1,0 +1,29 @@
+<section class="sub-hero">
+  <span>CONTACT</span>
+  <h1>Contact VAN</h1>
+  <p>{{ t.contact.intro }}</p>
+</section>
+<section class="section ivory">
+  <div class="contact-type-grid">
+    {% for item in t.contact.types %}
+      <button type="button" data-contact-type="{{ item }}">{{ item }}</button>
+    {% endfor %}
+  </div>
+  <form class="contact-form" data-contact-form novalidate>
+    <label>Organization<input name="organization" required></label>
+    <label>Name<input name="name" required></label>
+    <label>Email<input type="email" name="email" required></label>
+    <label>Phone (optional)<input name="phone"></label>
+    <label>Inquiry Type<select name="inquiryType" required>{% for item in t.contact.types %}<option>{{ item }}</option>{% endfor %}</select></label>
+    <label>Subject<input name="subject" required></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <label class="check-line"><input type="checkbox" name="agreement" required> <span>{{ t.contact.form.agreement }} <a href="{{ t.prefix }}/privacy/">({{ t.labels.privacy }})</a></span></label>
+    <p class="form-status" data-form-status aria-live="polite"></p>
+    <button class="button button-dark" type="submit" disabled>{{ t.contact.form.submit }}</button>
+  </form>
+</section>
+<section class="section contact-info">
+  <h2>Official Contact</h2>
+  <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p>Instagram · LinkedIn · YouTube placeholders are available in the footer.</p>
+</section>

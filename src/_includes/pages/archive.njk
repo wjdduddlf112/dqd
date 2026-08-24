@@ -1,0 +1,23 @@
+<section class="sub-hero">
+  <span>ARCHIVE</span>
+  <h1>Archive</h1>
+  <p>{{ t.archive.intro }}</p>
+</section>
+<section class="section ivory">
+  <div class="filter-bar" aria-label="Archive filters">
+    {% for filter in t.archive.filters %}
+      <button type="button" data-archive-filter="{{ filter }}" class="{{ 'is-active' if loop.first else '' }}">{{ filter }}</button>
+    {% endfor %}
+  </div>
+  <div class="archive-grid">
+    {% for item in archivePages | where("locale", locale) %}
+      <article class="archive-card" data-archive-category="{{ item.category }}">
+        <img src="{{ item.image }}" width="520" height="280" loading="lazy" alt="{{ item.title }} image placeholder">
+        <span>{{ item.category }} · {{ item.date }}</span>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.excerpt }}</p>
+        <a href="{{ item.permalink }}">{{ t.labels.readMore }}</a>
+      </article>
+    {% endfor %}
+  </div>
+</section>

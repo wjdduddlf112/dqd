@@ -1,0 +1,23 @@
+{% import "partials/cards.njk" as card %}
+<section class="sub-hero">
+  <span>PARTNERS</span>
+  <h1>Partners</h1>
+  <p>{{ t.partnersPage.intro }}</p>
+</section>
+{% for group in t.partnersPage.categories %}
+<section class="section {{ 'ivory' if loop.index % 2 == 1 else '' }}">
+  {{ card.sectionKicker(group.title, group.title, "로고 이미지는 src/assets/images에서 교체하고 데이터 파일에서 이름을 관리합니다.") }}
+  <div class="logo-grid">
+    {% for name in group.items %}
+      {{ card.logoCard({ name: name, tier: group.title }) }}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<section class="cta-band">
+  <div>
+    <span>Work with VAN</span>
+    <h2>공동 개최, 후원, 초청, 미디어 협력을 제안하세요</h2>
+  </div>
+  <a class="button button-light" href="{{ t.prefix }}/contact/">{{ t.labels.contactUs }}</a>
+</section>

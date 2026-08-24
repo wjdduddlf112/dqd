@@ -1,0 +1,123 @@
+{% set t = locales[locale] %}
+{% if post %}
+  {% set pageTitle = post.title + " | VAN Archive" %}
+  {% set pageDescription = post.excerpt %}
+{% else %}
+  {% set m = t.meta[pageKey] %}
+  {% set pageTitle = m.title %}
+  {% set pageDescription = m.description %}
+{% endif %}
+{% if locale == "ko" %}
+  {% set koPath = page.url %}
+  {% if page.url == "/" %}
+    {% set enPath = "/en/" %}
+  {% else %}
+    {% set enPath = "/en" + page.url %}
+  {% endif %}
+{% else %}
+  {% set enPath = page.url %}
+  {% set koPath = page.url | replace("/en", "") %}
+  {% if koPath == "" %}
+    {% set koPath = "/" %}
+  {% endif %}
+{% endif %}
+<!doctype html>
+<html lang="{{ t.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ pageTitle }}</title>
+    <meta name="description" content="{{ pageDescription }}">
+    <link rel="canonical" href="{{ site.baseUrl }}{{ page.url }}">
+    <link rel="alternate" hreflang="ko" href="{{ site.baseUrl }}{{ koPath }}">
+    <link rel="alternate" hreflang="en" href="{{ site.baseUrl }}{{ enPath }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.baseUrl }}/">
+    <meta property="og:type" content="{{ 'article' if post else 'website' }}">
+    <meta property="og:site_name" content="VAN">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ pageDescription }}">
+    <meta property="og:url" content="{{ site.baseUrl }}{{ page.url }}">
+    <meta property="og:image" content="{{ site.baseUrl }}/assets/images/og-placeholder.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ pageTitle }}">
+    <meta name="twitter:description" content="{{ pageDescription }}">
+    <meta name="twitter:image" content="{{ site.baseUrl }}/assets/images/og-placeholder.svg">
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VAN",
+        "url": "{{ site.baseUrl }}/",
+        "email": "{{ site.email }}",
+        "sameAs": [{% for item in site.social %}"{{ item.url }}"{% if not loop.last %},{% endif %}{% endfor %}]
+      }
+    </script>
+    {% if pageKey == "conference" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "VAN Conference 2026",
+        "description": "{{ t.conference.summary }}",
+        "startDate": "2026-09-12T10:00:00+09:00",
+        "endDate": "2026-09-12T18:00:00+09:00",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "{{ t.conference.venue }}",
+          "address": "{{ t.conference.venue }}"
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "VAN",
+          "url": "{{ site.baseUrl }}/"
+        },
+        "image": "{{ site.baseUrl }}/assets/images/og-placeholder.svg",
+        "url": "{{ site.baseUrl }}/conference/2026/"
+      }
+    </script>
+    {% endif %}
+    {% if pageKey != "home" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "VAN",
+            "item": "{{ site.baseUrl }}{{ t.homePath }}"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "{{ post.title if post else pageTitle }}",
+            "item": "{{ site.baseUrl }}{{ page.url }}"
+          }
+        ]
+      }
+    </script>
+    {% endif %}
+  </head>
+  <body data-locale="{{ locale }}">
+    {% include "partials/header.njk" %}
+    <main id="main-content">
+      {{ content | safe }}
+    </main>
+    {% include "partials/footer.njk" %}
+    <div class="consent-banner" data-consent-banner hidden>
+      <p>{{ t.consent.message }}</p>
+      <div class="consent-actions">
+        <button class="button button-ghost" type="button" data-consent-decline>{{ t.consent.decline }}</button>
+        <button class="button button-light" type="button" data-consent-accept>{{ t.consent.accept }}</button>
+      </div>
+    </div>
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/assets/js/forms.js" defer></script>
+    <script src="/assets/js/consent.js" defer></script>
+  </body>
+</html>

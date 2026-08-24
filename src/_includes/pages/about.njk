@@ -1,0 +1,25 @@
+{% import "partials/cards.njk" as card %}
+<section class="sub-hero">
+  <span>ABOUT VAN</span>
+  <h1>VAN</h1>
+  <p>{{ t.about.intro }}</p>
+</section>
+<section class="section ivory">
+  <div class="feature-grid">
+    {% for item in t.about.sections %}
+      <article>
+        <span>0{{ loop.index }}</span>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.body }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section">
+  {{ card.sectionKicker("Representative Team", "팀", "실제 데이터 제공 전까지 자연스러운 card UI를 유지하는 placeholder입니다.") }}
+  <div class="person-grid">
+    {% for person in t.about.team %}
+      {{ card.personCard(person) }}
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,26 @@
+{% if locale == "ko" %}
+  {% set langHref = enPath %}
+{% else %}
+  {% set langHref = koPath %}
+{% endif %}
+<header class="site-header">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="nav-shell" aria-label="Primary navigation">
+    <a class="brand" href="{{ t.homePath }}" aria-label="VAN home">
+      <span class="brand-mark">V</span>
+      <span class="brand-word">VAN</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <div class="nav-menu" id="primary-menu">
+      {% for item in t.nav %}
+        <a href="{{ item.href }}">{{ item.label }}</a>
+      {% endfor %}
+      <a class="lang-switch" href="{{ langHref }}">{{ t.localeLabel }} / {{ t.otherLocaleLabel }}</a>
+    </div>
+  </nav>
+</header>

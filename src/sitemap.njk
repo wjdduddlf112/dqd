@@ -1,0 +1,21 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for path in ["/", "/conference/2026/", "/about/", "/application/", "/partners/", "/archive/", "/contact/", "/privacy/", "/en/", "/en/conference/2026/", "/en/about/", "/en/application/", "/en/partners/", "/en/archive/", "/en/contact/", "/en/privacy/"] %}
+  <url>
+    <loc>{{ site.baseUrl }}{{ path }}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>{{ "1.0" if path == "/" else "0.8" }}</priority>
+  </url>
+{% endfor %}
+{% for item in archivePages %}
+  <url>
+    <loc>{{ site.baseUrl }}{{ item.permalink }}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+{% endfor %}
+</urlset>

@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a class="footer-brand" href="{{ t.homePath }}">VAN</a>
+      <p>{{ t.footer.tagline }}</p>
+    </div>
+    <div class="footer-links">
+      {% for item in t.nav %}
+        <a href="{{ item.href }}">{{ item.label }}</a>
+      {% endfor %}
+      <a href="{{ t.prefix }}/privacy/">{{ t.labels.privacy }}</a>
+    </div>
+    <div class="footer-social">
+      {% for item in site.social %}
+        <a href="{{ item.url }}">{{ item.label }}</a>
+      {% endfor %}
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="{{ koPath }}">KR</a>
+      <a href="{{ enPath }}">EN</a>
+    </div>
+  </div>
+  <p class="copyright">{{ t.footer.copyright }}</p>
+</footer>

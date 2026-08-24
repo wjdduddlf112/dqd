@@ -1,0 +1,26 @@
+{% macro personCard(person) %}
+<article class="person-card">
+  <img src="/assets/images/portrait-placeholder.svg" width="320" height="320" loading="lazy" alt="{{ person.name }} portrait placeholder">
+  <div>
+    <h3>{{ person.name }}</h3>
+    <p>{{ person.organization or person.position }}</p>
+    <span>{{ person.position }}</span>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro logoCard(item) %}
+<article class="logo-card">
+  <img src="/assets/images/logo-placeholder.svg" width="220" height="120" loading="lazy" alt="{{ item.name }} logo placeholder">
+  <strong>{{ item.name }}</strong>
+  <span>{{ item.tier }}</span>
+</article>
+{% endmacro %}
+
+{% macro sectionKicker(kicker, title, body) %}
+<div class="section-head">
+  <span class="kicker">{{ kicker }}</span>
+  <h2>{{ title }}</h2>
+  {% if body %}<p>{{ body }}</p>{% endif %}
+</div>
+{% endmacro %}
