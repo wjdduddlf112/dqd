@@ -2,11 +2,13 @@
 permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
+{%- set buildDate = page.date.toISOString().slice(0, 10) -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {% for path in ["/", "/conference/2026/", "/about/", "/application/", "/partners/", "/archive/", "/contact/", "/privacy/", "/en/", "/en/conference/2026/", "/en/about/", "/en/application/", "/en/partners/", "/en/archive/", "/en/contact/", "/en/privacy/"] %}
   <url>
     <loc>{{ site.baseUrl }}{{ path }}</loc>
+    <lastmod>{{ buildDate }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>{{ "1.0" if path == "/" else "0.8" }}</priority>
   </url>
@@ -14,6 +16,7 @@ eleventyExcludeFromCollections: true
 {% for item in archivePages %}
   <url>
     <loc>{{ site.baseUrl }}{{ item.permalink }}</loc>
+    <lastmod>{{ buildDate if item.date > buildDate else item.date }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
