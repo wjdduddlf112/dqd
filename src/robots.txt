@@ -1,4 +1,73 @@
+# VAN Conference - robots.txt
+# Crawler access policy for search engines and generative AI
+
+# ---- Default policy ----
 User-agent: *
 Allow: /
 
+# ---- Search engine crawlers ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ---- Generative AI crawlers (OpenAI) ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# ---- Generative AI crawlers (Anthropic) ----
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# ---- Generative AI crawlers (Perplexity) ----
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ---- Generative AI crawlers (Google Gemini / AI Overviews) ----
+User-agent: Google-Extended
+Allow: /
+
+# ---- Generative AI crawlers (Apple Intelligence) ----
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ---- Generative AI crawlers (others) ----
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# ---- Sitemap ----
 Sitemap: https://www.vanconf.com/sitemap.xml

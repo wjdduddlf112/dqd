@@ -68,7 +68,14 @@
         "location": {
           "@type": "Place",
           "name": "{{ t.conference.venue }}",
-          "address": "{{ t.conference.venue }}"
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "청파로47길 100",
+            "addressLocality": "용산구",
+            "addressRegion": "서울특별시",
+            "postalCode": "04310",
+            "addressCountry": "KR"
+          }
         },
         "organizer": {
           "@type": "Organization",
