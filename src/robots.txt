@@ -70,5 +70,4 @@ User-agent: cohere-ai
 Allow: /
 
 # ---- Sitemap ----
-Sitemap: https://wjdduddlf112.github.io/dqd/sitemap.xml
 Sitemap: https://www.vanconf.com/sitemap.xml
